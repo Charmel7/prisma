@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>Lucide — logo</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- verre senior -->
+    <circle cx="80" cy="120" r="50" stroke="#0F9E96" stroke-width="9"/>
+    <!-- verre junior -->
+    <circle cx="185" cy="120" r="32" stroke="#7C6FE0" stroke-width="9"/>
+    <!-- pont -->
+    <path d="M128,112 Q141,90 155,104" stroke="#F4A93B" stroke-width="9"/>
+    <circle cx="141" cy="97" r="8" fill="#F4A93B" stroke="none"/>
+    <!-- branches -->
+    <line x1="40" y1="95" x2="18" y2="80" stroke="#0F9E96" stroke-width="9"/>
+    <line x1="207" y1="102" x2="228" y2="88" stroke="#7C6FE0" stroke-width="9"/>
+    <!-- reflet, verre senior -->
+    <path d="M56,92 Q46,102 50,120" stroke="#FFFFFF" stroke-width="6" stroke-opacity="0.55"/>
+  </g>
+</svg>

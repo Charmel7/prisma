@@ -1,0 +1,164 @@
+[
+  {
+    "id": "r1",
+    "confidence": "uncertain",
+    "conclusion": "We're not sure. Here's why we're hesitating.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Source",
+        "description": "We don't know this site well. It's not mentioned by mainstream media."
+      },
+      {
+        "icon": "image",
+        "title": "Image",
+        "description": "The shadows and lighting don't match. It doesn't look like a real photo."
+      },
+      {
+        "icon": "language",
+        "title": "Context",
+        "description": "No one else is reporting this. If it were important, other media would mention it."
+      },
+      {
+        "icon": "visibility",
+        "title": "What LUCIDE observed",
+        "description": "Several small details make us think this image was edited or fabricated."
+      }
+    ]
+  },
+  {
+    "id": "r2",
+    "confidence": "high",
+    "conclusion": "This information seems reliable based on our checks.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Source",
+        "description": "The site is well-known. The article is signed and sources are cited."
+      },
+      {
+        "icon": "image",
+        "title": "Image",
+        "description": "The photo is consistent. Nothing unusual in the shadows or details."
+      },
+      {
+        "icon": "language",
+        "title": "Context",
+        "description": "Several independent media are reporting the same thing. They have the same sources."
+      },
+      {
+        "icon": "visibility",
+        "title": "What LUCIDE observed",
+        "description": "Everything is consistent. We saw no signs of tampering."
+      }
+    ]
+  },
+  {
+    "id": "r3",
+    "confidence": "uncertain",
+    "conclusion": "Better to be cautious before sharing.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Source",
+        "description": "We can't tell who's publishing this. No author or organization name."
+      },
+      {
+        "icon": "image",
+        "title": "Image",
+        "description": "The photo is several years old. It's been brought back to talk about a recent event."
+      },
+      {
+        "icon": "language",
+        "title": "Context",
+        "description": "What's described doesn't match what verified sources say."
+      },
+      {
+        "icon": "visibility",
+        "title": "What LUCIDE observed",
+        "description": "Unknown source + old photo reused = check before sharing."
+      }
+    ]
+  },
+  {
+    "id": "r4",
+    "confidence": "high",
+    "conclusion": "Everything seems consistent. This information appears authentic.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Source",
+        "description": "The information comes from an official organization. You can find their publications online."
+      },
+      {
+        "icon": "image",
+        "title": "Image",
+        "description": "The photo matches what we see in archives of this event."
+      },
+      {
+        "icon": "language",
+        "title": "Context",
+        "description": "What's said is confirmed by several fact-checking sites."
+      },
+      {
+        "icon": "visibility",
+        "title": "What LUCIDE observed",
+        "description": "We found no signs of modification. Nothing seems suspicious."
+      }
+    ]
+  },
+  {
+    "id": "r5",
+    "confidence": "uncertain",
+    "conclusion": "We advise caution: some elements aren't clear.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Source",
+        "description": "The site is new. We don't know its history or reliability."
+      },
+      {
+        "icon": "image",
+        "title": "Image",
+        "description": "The photo's technical information shows it was modified."
+      },
+      {
+        "icon": "language",
+        "title": "Context",
+        "description": "The tone is very emotional. That's a common technique to make people share without thinking."
+      },
+      {
+        "icon": "visibility",
+        "title": "What LUCIDE observed",
+        "description": "We suggest you check a verification site before sharing."
+      }
+    ]
+  },
+  {
+    "id": "r6",
+    "confidence": "high",
+    "conclusion": "This information seems reliable to us. The sources match.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Source",
+        "description": "The article is signed by a journalist who writes regularly for this media outlet."
+      },
+      {
+        "icon": "image",
+        "title": "Image",
+        "description": "The photo comes from a news agency. It matches what's described."
+      },
+      {
+        "icon": "language",
+        "title": "Context",
+        "description": "The tone is neutral. The claims are backed by figures and sources."
+      },
+      {
+        "icon": "visibility",
+        "title": "What LUCIDE observed",
+        "description": "All elements fit together. We didn't see anything that would raise doubts."
+      }
+    ]
+  }
+]

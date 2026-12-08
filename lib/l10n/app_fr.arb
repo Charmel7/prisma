@@ -1,0 +1,158 @@
+{
+  "@@locale": "fr",
+  "appName": "LUCIDE",
+  "homeWelcome": "Un doute ? Regardons cela ensemble",
+  "homeWelcomeBack": "Bon retour ! Prêt à regarder cela ensemble ?",
+  "verifyTitle": "Vérifier une information",
+  "verifySubtitle": "Un doute ? Regardons cela ensemble",
+  "verifyButton": "Vérifier",
+  "exploreTitle": "Explorer",
+  "exploreSubtitle": "Découvrir des ressources",
+  "playTitle": "Défis",
+  "playSubtitle": "Entraînons-nous pendant deux minutes",
+  "tipLabel": "Le saviez-vous ?",
+  "tipLearnMore": "Découvrir pourquoi",
+  "tipFallback": "Les émotions fortes dans un titre sont souvent un indice de manipulation.",
+  "importTitle": "Que voulez-vous vérifier ?",
+  "importHint": "Collez un lien ou un texte ici",
+  "importImageButton": "Ou importer une image",
+  "analyzeButton": "Analyser",
+  "analysisStep1": "Nous regardons la source...",
+  "analysisStep2": "Nous examinons les visages...",
+  "analysisStep3": "Nous vérifions le contexte...",
+  "analysisStep4": "Nous préparons ce que nous avons observé...",
+  "analysisWait": "Cela demande un peu plus de temps, merci de patienter",
+  "analysisContent": "Contenu à analyser",
+  "importImageSelected": "Image sélectionnée pour l'analyse",
+  "resultTitle": "Qu'avons-nous trouvé ?",
+  "resultShare": "Partager à un proche",
+  "resultLearnMore": "Comprendre davantage",
+  "resultTrySimilar": "Essayer un exercice similaire",
+  "resultClose": "Fermer",
+  "playHubTitle": "Que voulez-vous apprendre ?",
+  "playHubStart": "Commencer",
+  "resourcesTitle": "Ressources",
+  "resourceLabel": "Ressource",
+  "resourcesHeroTitle": "Comprendre pour se protéger",
+  "resourcesHeroSubtitle": "Des guides courts et pratiques pour décrypter le numérique au quotidien.",
+  "errorTitle": "Ce n'est pas encore tout à fait ça",
+  "errorMessage": "Nous n'avons pas pu regarder ce contenu. Vérifiez qu'il s'agit bien d'une image, d'un lien ou d'un texte.",
+  "errorRetry": "Essayer autrement",
+  "emptyTitle": "Rien pour le moment",
+  "emptyMessage": "Revenez un peu plus tard.",
+  "resultObservedLabel": "Ce que LUCIDE a observé"
+
+  ,
+  "shareLinkCopied": "Lien de partage copié.",
+  "guidePractical": "Guide pratique",
+  "putIntoPractice": "Mettre en pratique",
+  "practiceDescription": "Testez vos réflexes avec nos défis pratiques de 2 minutes.",
+  "launchChallenge": "Lancer un défi"
+  ,
+  "twoComplementaryPaths": "Deux parcours complémentaires pour affûter vos réflexes.",
+  "exploreSubtitleShort": "Guides courts pour comprendre et vous protéger.",
+  "browseLabel": "Parcourir",
+  "whatYouWillWorkOn": "Ce que vous allez travailler",
+  "skillImagesDeepfakes": "Images & deepfakes",
+  "skillCognitiveBiases": "Biais cognitifs",
+  "skillReliableSources": "Sources fiables",
+  "skillResponsibleSharing": "Partage responsable"
+  ,
+  "articleNotFound": "Article non trouvé.",
+  "readingTime": "{minutes} de lecture",
+  "@readingTime": {
+    "description": "Reading time label, minutes placeholder",
+    "placeholders": {
+      "minutes": {}
+    }
+  }
+  ,
+  "backLabel": "Retour",
+  "challengeUnavailable": "Aucun défi disponible",
+  "challengeProgress": "Défi {current} sur {total}",
+  "@challengeProgress": {
+    "description": "Challenge progress text with current and total placeholders",
+    "placeholders": {
+      "current": {},
+      "total": {}
+    }
+  }
+  ,
+  "fewMinutesPerDay": "Quelques minutes par jour suffisent pour repérer les signaux d'alerte.",
+  "challengeCorrectLabel": "Bien vu !",
+  "challengeObserveLabel": "À observer",
+  "challengeCorrectTitle": "Excellente observation !",
+  "challengeReviewTitle": "Regardons cela de plus près",
+  "challengeLearnMoreResources": "En savoir plus dans les ressources",
+  "challengeFinishTraining": "Terminer l'entraînement",
+  "challengeContinue": "Continuer",
+  "articlesBadge": "{count} articles",
+  "@articlesBadge": {
+    "description": "Badge showing number of articles",
+    "placeholders": {
+      "count": {}
+    }
+  }
+  ,
+  "verifyHelpText": "Vérifiez une image, un lien ou une actualité.",
+  "learnMoreAboutMil": "Apprenez en plus sur le MIL .",
+  "twoMinutesTraining": "2 min d'entraînement."
+  ,
+  "facetSourceTitle": "Source",
+  "facetSourceDescription": "Le site qui publie cette information n'est pas reconnu comme une source fiable.",
+  "facetImageTitle": "Image",
+  "facetImageDescription": "Les ombres et la lumière ne correspondent pas à une photo authentique.",
+  "facetContextTitle": "Contexte",
+  "facetContextDescription": "Cette information n'apparaît dans aucun média établi.",
+  "facetObservedDescription": "Plusieurs indices suggèrent que ce contenu a été modifié.",
+  "conclusionDefault": "Cette information mérite d'être vérifiée avec prudence.",
+  "indicesObserved": "{count, plural, =0{Aucun indice observé} one{# indice observé} other{# indices observés}}",
+  "@indicesObserved": {
+    "description": "Number of observed facets (pluralized)",
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "lucideBreakdown": "LUCIDE décortique le contenu en quatre dimensions.",
+  "inSummary": "En résumé"
+  ,
+  "whatsappTitle": "LUCIDE Vérification",
+  "onlineLabel": "En ligne",
+  "whatsappUserSampleMessage": "Transfert d'un message reçu :\n\"Regarde cette photo extraordinaire, un dragon dans le ciel à Paris !\" https://example.org/photo-dragon",
+  "whatsappAnalysisMessage": "🔍 LUCIDE a analysé votre contenu :\n\n• Source : Inconnue / non vérifiable\n• Image : Incohérences de lumière majeures\n• Conclusion : Cette image a été générée par une IA.\n\nPrenez soin de vérifier avant de transférer à d'autres proches !",
+  "whatsappInputHint": "Transférez un message ou un lien..."
+  ,
+
+  "@whatsappUserSampleMessage": {
+    "description": "Sample message shown in the WhatsApp mock screen to illustrate forwarded content"
+  },
+  "@whatsappAnalysisMessage": {
+    "description": "Analysis summary text used when sharing analysis via mock WhatsApp"
+  },
+  "@whatsappInputHint": {
+    "description": "Hint text for WhatsApp mock input"
+  },
+  "@shareLinkCopied": {
+    "description": "Snackbar message when a share link has been copied to clipboard"
+  },
+  "sessionCompletedTitle": "Bravo ! Session terminée",
+  "sessionSkillsIntro": "Voici les réflexes et compétences que vous avez renforcés :",
+  "verificationAndCriticalThinking": "Vérification et esprit critique",
+  "backToChallenges": "Retour aux défis"
+  ,
+  "resultHighBadge": "Éléments rassurants",
+  "resultHighSubtitle": "Voici ce que nous avons observé ensemble.",
+  "resultUncertainBadge": "Prudence recommandée",
+  "resultUncertainSubtitle": "Plusieurs indices méritent votre attention.",
+  "resultErrorBadge": "Analyse incomplète",
+  "resultErrorSubtitle": "Quelques indices restent difficiles à interpréter.",
+  "settingsTitle": "Paramètres",
+  "languageSettingLabel": "Langue",
+  "systemDefault": "Système (par défaut)",
+  "languageFrench": "Français",
+  "languageEnglish": "Anglais",
+  "languageTooltip": "Langue",
+  "languageSheetTitle": "Choisir la langue",
+  "languageAppLabel": "Langue de l'app",
+  "languageVoiceLabel": "Langue de la voix"
+}

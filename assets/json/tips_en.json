@@ -1,0 +1,52 @@
+[
+  {
+    "id": "t1",
+    "text": "A headline that plays on fear or anger is a warning sign. Step back and think.",
+    "articleId": "a5"
+  },
+  {
+    "id": "t2",
+    "text": "Before sharing a picture, look at the hands and the background. That's where mistakes often hide.",
+    "articleId": "a1"
+  },
+  {
+    "id": "t3",
+    "text": "A trustworthy site always names its authors and lists its sources.",
+    "articleId": "a4"
+  },
+  {
+    "id": "t4",
+    "text": "Cognitive biases affect everyone – even experts.",
+    "articleId": "a2"
+  },
+  {
+    "id": "t5",
+    "text": "If something sounds too shocking to be true, it often is. Be careful.",
+    "articleId": "a5"
+  },
+  {
+    "id": "t6",
+    "text": "Use reverse image search (Google Lens) to check if a photo has been used before.",
+    "articleId": "a1"
+  },
+  {
+    "id": "t7",
+    "text": "\"Share fast before it's censored\" – that's to rush you. Take your time instead.",
+    "articleId": "a5"
+  },
+  {
+    "id": "t8",
+    "text": "In a suspicious video, watch the eyes. Blinking that looks odd? That's a clue.",
+    "articleId": "a3"
+  },
+  {
+    "id": "t9",
+    "text": "If something shocks you, wait a day before sharing it.",
+    "articleId": "a5"
+  },
+  {
+    "id": "t10",
+    "text": "Sites like AFP Fact Check or Les Décodeurs verify information for free.",
+    "articleId": "a4"
+  }
+]

@@ -1,0 +1,278 @@
+[
+  {
+    "id": "c1",
+    "question": "Ðò fɔtóo ɖokpo mɛ ɔ, ɖiɖe mɛ e xó è ɖɔ é tɔn yì amyɔxwé. Amɔ̌, atín e ɖo gǔdo tɔn ɔ́ sín yɛ nɔ yi ɖisíxwé. Etɛ enɛ ka xlɛ́ we?",
+    "indiceLabel": "Kpɔ́n ɖiɖe ɖé",
+    "illustrationAsset": "assets/illustrations/senior_loading_analysis_phone_clock_icon_realtime_v2.svg",
+    "options": [
+      {
+        "id": "c1a",
+        "label": "Fótóo ɔ nyí nugbǒ dandan. Yìnyɔ́ lɛ sixu ɖyɔ hwenu e hwenu ɖò yiyi wɛ é."
+      },
+      {
+        "id": "c1b",
+        "label": "Nǔ enɛ nɔ xlɛ́ ɖɔ è sixu ko ɖyɔ fɔtóo ɔ alǒ bló nǔ e è ma tuùn ǎ é."
+      },
+      {
+        "id": "c1c",
+        "label": "É nɔ sín ninɔmɛ hwenu e è ɖè fɔtóo ɔ é wu kpowun."
+      }
+    ],
+    "correctOptionId": "c1b",
+    "explanation": "Ðò gbɛzán nǔgbo ɔ mɛ ɔ, ali ɖokpo géé jí wɛ weziza nɔ gosin. Enyi ɖiɖe lɛ yì fí vovo lɛ ɔ, hwɛhwɛ ɔ, enɛ nɔ xlɛ́ ɖɔ è tɛ́ ɖiɖe gègě ɖó kpɔ́. Nǔ e è nɔ mɔ ɖò fɔtóo adingbannɔ ɖé mɛ é ɖé wɛ nyí enɛ.",
+    "articleId": "a1"
+  },
+  {
+    "id": "c2",
+    "question": "A mɔ video ɖé bɔ gbɛtɔ́ ɖé ɖɔ xó e kpaca mɛ lɛ é. È ko má video ɔ azɔn 10 000 mɔ̌. Etɛ ka nyí nǔ nukɔntɔn e è ɖó na wà é?",
+    "indiceLabel": "Kpɔ́n jɔtɛn ɖé .",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "options": [
+      {
+        "id": "c2a",
+        "label": "Un nɔ má xá mɛvívɛ́ ce lɛ tlolo bo na dó gb’akpá nú ye."
+      },
+      {
+        "id": "c2b",
+        "label": "Un ɖò nǔ kpɔ́n wɛ ɖɔ xójlajla sín nǔ e è tuùn ganji lɛ é ɖě ka ɖò xó ɖɔ dó nǔ enɛ jí wɛ à jí."
+      },
+      {
+        "id": "c2c",
+        "label": "Un nɔ ɖɔ nú nyiɖée ɖɔ enyi mɛ gègě ko má mɔ̌ ɔ, nǔgbo wɛ é ɖó na nyí."
+      }
+    ],
+    "correctOptionId": "c2b",
+    "explanation": "Nǔ e è má é sín kɛ́n nyí nǔtí ǎ. Xó adingban tɔn lɛ sixu yawu gbakpé tawun. Nǔ e sɔgbe é: ba dò nú nǔ ɖɔ xójlawema syɛnsyɛn ɖé ka nɔ gudo nú nǔ e è ɖɔ é à jí.",
+    "articleId": "a4"
+  },
+  {
+    "id": "c3",
+    "question": "Tata ɖokpo ɖɔ: \"URGENT – Azɔwanu enɛ ɔ nɔ hu mɛ! Mi ma cobɔ mi na censure!\" Etɛ ka ɖó na gb’akpá nú we?",
+    "indiceLabel": "Nǔ e nɔ hɛn mɛ gble ɖò lee nǔ nɔ cí nú mɛ é linu é .",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c3a",
+        "label": "Xókwín URGENT ɔ ɖexlɛ́ ɖɔ akpáxwé lanmɛ na nɔ ganji tɔn ɖé wɛ nyí enɛ nugbǒ."
+      },
+      {
+        "id": "c3b",
+        "label": "Ylɔ e è nɔ ylɔ ɖɔ è ni yawu má “cobɔ è na gbéjé nǔ lɛ kpɔ́n é” nyí mɛblɛblɛ ɖé bo na dó glɔ́n ali nú nǔ lɛ gbéjé kpɔ́n."
+      },
+      {
+        "id": "c3c",
+        "label": "È nɔ xlɛ́ awovinú nǔgbo lɛ hwebǐnu mɔ̌."
+      }
+    ],
+    "correctOptionId": "c3b",
+    "explanation": "Nú è ɖò xɛsi ɖi nú we wɛ bo ɖò \"censure\" dó xɛsi we wɛ ɔ, nǔ e ba wɛ a ɖè tawun é wɛ nyí ɖɔ a ni má nǔ lɛ ma lin tamɛ kpɔ́n ǎ. Sɔ́ hwenu bo yì tɛn ɛntɛnɛti tɔn e jí è nɔ zán lanmɛ na nɔ ganji ɖè é ɖé jí.",
+    "articleId": "a5"
+  },
+  {
+    "id": "c4",
+    "question": "Ðò video ɖé mɛ ɔ, nǔjlajlatɔ́ ɔ nɔ xò nukúnmɛ zlɛ ǎ, alǒ é nɔ xò nukúnmɛ zlɛ hwɛhwɛ ǎ. Etɛ enɛ ka sixu xlɛ́?",
+    "indiceLabel": "Ðɔ ɖiɖe e è bló é ɖé .",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c4a",
+        "label": "É sɔ́ ayi ɖó nǔ jí tawun, é sɔgbe."
+      },
+      {
+        "id": "c4b",
+        "label": "Vlafo video e è bló ɖò ɔdinatɛ́ɛ jí é ɖé wɛ."
+      },
+      {
+        "id": "c4c",
+        "label": "Nǔ e è nɔ mɔ ɖò ɖiɖe ɔ mɛ é sixu ɖyɔ lee nukún lɛ cí é."
+      }
+    ],
+    "correctOptionId": "c4b",
+    "explanation": "Hwɛhwɛ ɔ, é nɔ vɛwǔ nú video e è bló ɖò ɔdinatɛ́ɛ jí lɛ é bɔ ye na xwedó lee nukúnmɛ nɔ cí ɖò jɔwamɔ linu é. Enyi gɔ́ na ɔ, nukúnmɛ sín tó lɛ ma ɖò wěxo ǎ alǒ gbè ɔ ɖyɔ ɔ, wuntun taji ɖé wɛ enɛ nyí.",
+    "articleId": "a3"
+  },
+  {
+    "id": "c5",
+    "question": "A ɖò nǔ e nɔ dó xɛsi mɛ lɛ é xà wɛ. A wá mɔ ɖɔ emi ko lin nǔ ɖokpo ɔ kpɔ́n. Mɛɖéekannuninɔ tɛ ka sixu wà nǔ dó hwɛɖiɖɔ towe wu?",
+    "indiceLabel": "Ðǒ ayi nǔ e nɔ zɔ́n bɔ è nɔ ɖó linlin agɔ lɛ é wu",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "options": [
+      {
+        "id": "c5a",
+        "label": "Confirmation bias: mǐ nɔ ɖi nǔ nú nǔ e nɔ xlɛ́ ɖɔ linlin mǐtɔn lɛ nyí nugbǒ é bɔkun hugǎn."
+      },
+      {
+        "id": "c5b",
+        "label": "Nǔ yɔyɔ̌ lɛ sín linlin: è nɔ ɖeji dó nǔ yɔyɔ̌ lɛ wu hwebǐnu."
+      },
+      {
+        "id": "c5c",
+        "label": "Nǔ e è nɔ flín lɛ é sín linlin: nǔ xóxó lɛ nɔ ɖò wɛn hú ɖěɖee jɛ dìn lɛ é ǎ."
+      }
+    ],
+    "correctOptionId": "c5a",
+    "explanation": "Taglomɛ mǐtɔn nɔ yí wǎn nú è ni ɖexlɛ́ ɖɔ emi ɖó hwɛjijɔ. Enɛ wu ɔ, mǐ nɔ yawu yí gbè nú nǔ e nɔ yì ali mǐtɔn jí lɛ é. Nǔ e è nɔ lin é: kanbyɔ hwiɖée ɖɔ “enyi un ba kúnnuɖenú e gbɔn vo nú enɛ é ɔ ka lo?”",
+    "articleId": "a2"
+  },
+  {
+    "id": "c6",
+    "question": "Fótóo ɖaxó ɖé ɖò yiyi wɛ. A bló ɖiɖe ɖé ba kpɔ́n bo mɔ ɖɔ é ko ɖó xwè 5. Etɛ a ka wá gbeta ɔ kɔn na?",
+    "indiceLabel": "Kpɔ́n jɔtɛn ɖé .",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c6a",
+        "label": "Mǐ sixu ɖò fɔtóo xóxó ɖé zán wɛ bo na dó bló bɔ mɛ lɛ na ɖi nǔ nú nǔ e jɛ ɖò malin-malin mɛ é ɖé."
+      },
+      {
+        "id": "c6b",
+        "label": "Azǎn ɖebǔ wɛ é na bo nyí ɔ, enyi ninɔmɛ ɔ cí mɔ̌ ɔ, fɔtóo ɔ sɔgbe."
+      },
+      {
+        "id": "c6c",
+        "label": "Reverse image search ɔ, è sixu ɖeji dó wutu tɔn ǎ, un tuùn ǎ."
+      }
+    ],
+    "correctOptionId": "c6a",
+    "explanation": "Adingban e è nɔ zán tawun é ɖé wɛ nyí enɛ: è nɔ ɖè fɔtóo xóxó ɖé tɔ́n bo nɔ xlɛ́ wɛn adingban tɔn lɛ. Google Lens alǒ TinEye nyí azɔwanú vɔ̌nu ɖé lɛ bo na dó gbéjé nǔ enɛ kpɔ́n ɖò cɛju klewun ɖé mɛ.",
+    "articleId": "a4"
+  },
+  {
+    "id": "c7",
+    "question": "Ðò ɖiɖe e è sɔ́ ɔdinatɛ́ɛ dó bló é ɖé mɛ ɔ, alɔ lɛ nɔ ɖó alɔví 6 alǒ ɖiɖe e ma sɔgbe ǎ lɛ é hweɖelɛnu. Nu etɛ ?",
+    "indiceLabel": "Ðɔ ɖiɖe e è bló é ɖé .",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c7a",
+        "label": "Ɔdinatɛ́ɛ lɛ nɔ mɔ wuvɛ̌ bo nɔ ɖè alɔ lɛ ganji. Nǔwanyido e è nɔ wà hwɛhwɛ é ɖé wɛ nyí enɛ."
+      },
+      {
+        "id": "c7b",
+        "label": "Nǔɖetɔ́ lɛ nɔ gɔ́ alɔví lɛ na bonu è na ɖó ayi ye wu."
+      },
+      {
+        "id": "c7c",
+        "label": "Sɛ́n ɖagbeɖagbe ɖé wɛ, alɔ lɛ wɛ è nɔ jló bo nɔ bló ɖó alɔkpa ɖé jí."
+      }
+    ],
+    "correctOptionId": "c7a",
+    "explanation": "Alɔ lɛ vɛ wu bɔ ɔdinatɛɛ ɖe na xwedo: alɔvi lɛ, xú lɛ, tɛnmɛ lɛ... Nǔ kpɛvi kpɛvi ɖe wɛ bɔ e na nɔ kpɔn hwebinu. Enyi alɔ ɖé cí nǔ e ma sɔgbe ǎ é ɖɔhun nú we hǔn, hɛn ayi towe ɖó te.",
+    "articleId": "a1"
+  },
+  {
+    "id": "c8",
+    "question": "Tan e è wlan ɖò malin-malin mɛ é ɖé nɔ ɖè wɛn mɔkpan tɔ́n ɖò kéze ɖokpo mɛ, bɔ ye bǐ nɔ ɖɔ xó dó toxóɖiɖɔ sín xóta ɖokpo ɔ jí. Etɛ enɛ ka xlɛ́?",
+    "indiceLabel": "Kpɔ́n akɔnta adingbannɔ lɛ",
+    "illustrationAsset": "assets/illustrations/senior_watching_video_media_phone_attentive_expression_v2.svg",
+    "options": [
+      {
+        "id": "c8a",
+        "label": "É nyí akpàkpà sɔ́ mɛ ɖé kpowun, nǔ yɔyɔ̌ ɖé ɖò finɛ ǎ."
+      },
+      {
+        "id": "c8b",
+        "label": "É sixu nyí akɔnta adingban tɔn ɖé alǒ tuto nǔjlajla tɔn ɖé."
+      },
+      {
+        "id": "c8c",
+        "label": "Hwɛhwɛ ɔ, tan yɔyɔ̌ lɛ nɔ dɔn mɛ hugǎn."
+      }
+    ],
+    "correctOptionId": "c8b",
+    "explanation": "Tan e è bló ɖò malin-malin mɛ, bo ɖò azɔ̌ wà wɛ tawun bo lɛ́ ɖò ahwan fun wɛ é ɖé nyí wuntun ɖé. Hweɖelɛnu ɔ, gbɛ̌ta lɛ nɔ ɖó akɔnta adingbannɔ gègě ayǐ bo na dó xlɛ́ ɖɔ mɛ bǐ wɛ nɔ lin nǔ ye ɖɔhun. Nɔ cɔ́ hwiɖée dó linlin ɖěɖee cí ɖɔ ye ɖò kpɔ́ dín lɛ é wu.",
+    "articleId": "a6"
+  },
+  {
+    "id": "c9",
+    "question": "A ɖò nǔ ɖokpo ɔ xà wɛ ɖò xota vovo atɔn mɛ. A nɔ wá kudeji d’eji ɖɔ nǔgbo wɛ. Nǔ tɛ ka ɖò jijɛ wɛ?",
+    "indiceLabel": "Ðǒ ayi nǔ e nɔ zɔ́n bɔ è nɔ ɖó linlin agɔ lɛ é wu",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "options": [
+      {
+        "id": "c9a",
+        "label": "Nǔ e è nɔ vɔ́ ɖɔ é: lee mǐ nɔ mɔ nǔ jɛ nǔ mɛ gbɔn é ɔ, mɔ̌ wɛ é nɔ cí nǔgbo ɖɔhun nú mǐ gbɔn é nɛ."
+      },
+      {
+        "id": "c9b",
+        "label": "Nǔ vovo atɔn wɛ è ɖó na ɖeji dó wutu tɔn."
+      },
+      {
+        "id": "c9c",
+        "label": "Nú mɛ gègě ɖɔ mɔ̌ ɔ, nǔgbo wɛ."
+      }
+    ],
+    "correctOptionId": "c9a",
+    "explanation": "Taglomɛ mǐtɔn nɔ jó éɖée dó bɔ nǔ e è nɔ vɔ́ ɖɔ lɛ é nɔ xò nǔ kpɔ́n. Nǔ e è mɔ azɔn atɔ́ɔ́n lɛ é nɔ cí nǔ e è sixu ɖeji dó wutu tɔn hugǎn é ɖɔhun nú mǐ. Nǔ e è nɔ jla lɛ é nɔ zán linlin agɔ enɛ gbɔn wɛn ɖokpo ɔ lɛ xixo dó tɛn ɛntɛnɛti tɔn lɛ jí gblamɛ.",
+    "articleId": "a2"
+  },
+  {
+    "id": "c10",
+    "question": "Tɛn Ɛntɛnɛti tɔn ɖé nɔ ɖè xota e nɔ ɖó adohu adohu nú mɛ é ɖé tɔ́n, amɔ̌, è nɔ ylɔ mɛ e wlan é sín nyikɔ alǒ fí e é gosin é ǎ. Nɛ̌ a ka ɖe gbɔn ?",
+    "indiceLabel": "Kpɔ́n jɔtɛn ɖé .",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c10a",
+        "label": "Hweɖelɛnu ɔ, wema wlantɔ́ lɛ nɔ jló na nɔ hwlahwlá, é sɔgbe."
+      },
+      {
+        "id": "c10b",
+        "label": "Un ɖò ɖiɖe ɖé yí wɛ bo ɖò fí ɖevo lɛ ba wɛ."
+      },
+      {
+        "id": "c10c",
+        "label": "Tɛn ɛntɛnɛti tɔn e nɔ ɖè xota gègě tɔ́n é ɔ, è sixu ɖeji dó wǔ tɔn."
+      }
+    ],
+    "correctOptionId": "c10b",
+    "explanation": "È nɔ ɖó alɔ xota ɖagbe ɖé jí, bo nɔ lɛ́ ɖɔ fí e é gosin é. Nú é ma nyí mɔ̌ ǎ ɔ, asya vɔvɔ ɖé wɛ. Yi AFP Factuel alǒ Décodeurs jí bo kpɔ́n.",
+    "articleId": "a4"
+  },
+  {
+    "id": "c11",
+    "question": "Video ɖé xlɛ́ toxóɖɔtɔ́ ɖé bɔ é ɖò xó ɖé ɖɔ wɛ bo dó winnya mɛ. Amɔ̌, nuvínu tɔn lɛ nɔ sɔgbe xá xógbe lɛ ǎ. Etɛ enɛ ka sixu hwla?",
+    "indiceLabel": "Ðɔ ɖiɖe e è bló é ɖé .",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c11a",
+        "label": "É sixu ko nyí tagba kancica tɔn ɖé wɛ bo nɔ ɖyɔ gbè ɔ."
+      },
+      {
+        "id": "c11b",
+        "label": "É sixu nyí video adingban tɔn ɖé, adingban gɔngɔn ɖé."
+      },
+      {
+        "id": "c11c",
+        "label": "Video e è xò kplé lɛ é nɔ ɖó blɔ̌ mɔhun hwebǐnu."
+      }
+    ],
+    "correctOptionId": "c11b",
+    "explanation": "Nǔ e ɖò nuvínu kpo gbè kpo tɛntin é nyí wuntun video e è zán é tɔn ɖé. Kpɔ́n nukún lɛ kpo nukúnmɛ sín tó lɛ kpo lɔmɔ̌. Enyi nǔ gègě kplé ɖó kpɔ́ hǔn, cɔ́ hwiɖée.",
+    "articleId": "a3"
+  },
+  {
+    "id": "c12",
+    "question": "Xota ɖé nɔ byɔ ayi mɛ nú we, bɔ a nɔ jló na má tlolo. Linlin tɛ ka nyɔ́ hugǎn?",
+    "indiceLabel": "Nǔ e nɔ hɛn mɛ gble ɖò lee nǔ nɔ cí nú mɛ é linu é .",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c12a",
+        "label": "Enyi un yí wǎn nú nǔ ɔ, ɖó nǔ e è ɖɔ lɛ é ɖò taji wutu wɛ. Un na má tlolo."
+      },
+      {
+        "id": "c12b",
+        "label": "Un nɔ sɔ́ hwenu bo nɔ gbéjé kpɔ́n cobo nɔ má, enyi un na bo tlɛ jló na wà nǔ ɔ nɛ."
+      },
+      {
+        "id": "c12c",
+        "label": "Un nɔ má wɛn lee nǔ nɔ cí nú mɛ é tɔn gbeɖé ǎ, adingban wɛ é nɔ nyí hwebǐnu."
+      }
+    ],
+    "correctOptionId": "c12b",
+    "explanation": "Hwɛhwɛ ɔ, wɛn adingban tɔn lɛ nɔ xò lee nǔ nɔ cí nú mɛ é zlɛ. Enyi nǔ dɔn we ɔ, hwenu e a na nɔte é nɛ. Sɔ́ ganxixo 24. Nǔ e è ɖɔ nǔgbó nǔgbó ɔ́ ná nɔ ayǐ káká jɛ sɔ.",
+    "articleId": "a5"
+  }
+]

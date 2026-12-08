@@ -1,0 +1,674 @@
+[
+  {
+    "key": "analysisContent",
+    "fr": "Contenu à analyser",
+    "en": "Content to analyze",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "analysisStep1",
+    "fr": "Nous regardons la source...",
+    "en": "We're checking the source...",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "analysisStep2",
+    "fr": "Nous examinons les visages...",
+    "en": "We're examining faces...",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "analysisStep3",
+    "fr": "Nous vérifions le contexte...",
+    "en": "We're checking the context...",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "analysisStep4",
+    "fr": "Nous préparons ce que nous avons observé...",
+    "en": "We're preparing what we've observed...",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "analysisWait",
+    "fr": "Cela demande un peu plus de temps, merci de patienter",
+    "en": "This takes a bit longer, please wait",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "analyzeButton",
+    "fr": "Analyser",
+    "en": "Analyze",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "appName",
+    "fr": "LUCIDE",
+    "en": "LUCIDE",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "articleNotFound",
+    "fr": "Article non trouvé.",
+    "en": "Article not found.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "articlesBadge",
+    "fr": "{count} articles",
+    "en": "{count} articles",
+    "description": "Badge showing number of articles",
+    "placeholders": "count"
+  },
+  {
+    "key": "backLabel",
+    "fr": "Retour",
+    "en": "Back",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "backToChallenges",
+    "fr": "Retour aux défis",
+    "en": "Back to challenges",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "browseLabel",
+    "fr": "Parcourir",
+    "en": "Browse",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "challengeContinue",
+    "fr": "Continuer",
+    "en": "Continue",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "challengeCorrectLabel",
+    "fr": "Bien vu !",
+    "en": "Well spotted!",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "challengeCorrectTitle",
+    "fr": "Excellente observation !",
+    "en": "Excellent observation!",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "challengeFinishTraining",
+    "fr": "Terminer l'entraînement",
+    "en": "Finish training",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "challengeLearnMoreResources",
+    "fr": "En savoir plus dans les ressources",
+    "en": "Learn more in resources",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "challengeObserveLabel",
+    "fr": "À observer",
+    "en": "Needs checking",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "challengeProgress",
+    "fr": "Défi {current} sur {total}",
+    "en": "Challenge {current} of {total}",
+    "description": "Challenge progress text with current and total placeholders",
+    "placeholders": "current,total"
+  },
+  {
+    "key": "challengeReviewTitle",
+    "fr": "Regardons cela de plus près",
+    "en": "Let's look at this more closely",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "challengeUnavailable",
+    "fr": "Aucun défi disponible",
+    "en": "No challenge available",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "conclusionDefault",
+    "fr": "Cette information mérite d'être vérifiée avec prudence.",
+    "en": "This information should be verified cautiously.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "emptyMessage",
+    "fr": "Revenez un peu plus tard.",
+    "en": "Come back later.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "emptyTitle",
+    "fr": "Rien pour le moment",
+    "en": "Nothing for now",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "errorMessage",
+    "fr": "Nous n'avons pas pu regarder ce contenu. Vérifiez qu'il s'agit bien d'une image, d'un lien ou d'un texte.",
+    "en": "We couldn't analyze this content. Make sure it's an image, a link, or a text.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "errorRetry",
+    "fr": "Essayer autrement",
+    "en": "Try another way",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "errorTitle",
+    "fr": "Ce n'est pas encore tout à fait ça",
+    "en": "Not quite right yet",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "exploreSubtitle",
+    "fr": "Découvrir des ressources",
+    "en": "Discover resources",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "exploreSubtitleShort",
+    "fr": "Guides courts pour comprendre et vous protéger.",
+    "en": "Short guides to understand and protect yourself.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "exploreTitle",
+    "fr": "Explorer",
+    "en": "Explore",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "facetContextDescription",
+    "fr": "Cette information n'apparaît dans aucun média établi.",
+    "en": "This information does not appear in established media.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "facetContextTitle",
+    "fr": "Contexte",
+    "en": "Context",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "facetImageDescription",
+    "fr": "Les ombres et la lumière ne correspondent pas à une photo authentique.",
+    "en": "Shadows and lighting do not match an authentic photo.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "facetImageTitle",
+    "fr": "Image",
+    "en": "Image",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "facetObservedDescription",
+    "fr": "Plusieurs indices suggèrent que ce contenu a été modifié.",
+    "en": "Several indicators suggest this content was modified.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "facetSourceDescription",
+    "fr": "Le site qui publie cette information n'est pas reconnu comme une source fiable.",
+    "en": "The site publishing this information is not recognized as a reliable source.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "facetSourceTitle",
+    "fr": "Source",
+    "en": "Source",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "fewMinutesPerDay",
+    "fr": "Quelques minutes par jour suffisent pour repérer les signaux d'alerte.",
+    "en": "A few minutes a day is enough to spot warning signs.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "guidePractical",
+    "fr": "Guide pratique",
+    "en": "Practical guide",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "homeWelcome",
+    "fr": "Un doute ? Regardons cela ensemble",
+    "en": "Not sure? Let's look at this together",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "homeWelcomeBack",
+    "fr": "Bon retour ! Prêt à regarder cela ensemble ?",
+    "en": "Welcome back! Ready to look together?",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "importHint",
+    "fr": "Collez un lien ou un texte ici",
+    "en": "Paste a link or text here",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "importImageButton",
+    "fr": "Ou importer une image",
+    "en": "Or upload an image",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "importImageSelected",
+    "fr": "Image sélectionnée pour l'analyse",
+    "en": "Image selected for analysis",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "importTitle",
+    "fr": "Que voulez-vous vérifier ?",
+    "en": "What would you like to verify?",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "inSummary",
+    "fr": "En résumé",
+    "en": "In summary",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "indicesObserved",
+    "fr": "{count, plural, =0{Aucun indice observé} one{# indice observé} other{# indices observés}}",
+    "en": "{count, plural, =0{No indicators observed} one{# observed indicator} other{# observed indicators}}",
+    "description": "Number of observed facets (pluralized)",
+    "placeholders": "count"
+  },
+  {
+    "key": "languageEnglish",
+    "fr": "Anglais",
+    "en": "English",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "languageFrench",
+    "fr": "Français",
+    "en": "French",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "languageSettingLabel",
+    "fr": "Langue",
+    "en": "Language",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "launchChallenge",
+    "fr": "Lancer un défi",
+    "en": "Start a challenge",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "learnMoreAboutMil",
+    "fr": "Apprenez en plus sur le MIL .",
+    "en": "Learn more about MIL.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "lucideBreakdown",
+    "fr": "LUCIDE décortique le contenu en quatre dimensions.",
+    "en": "LUCIDE breaks down the content into four dimensions.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "onlineLabel",
+    "fr": "En ligne",
+    "en": "Online",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "playHubStart",
+    "fr": "Commencer",
+    "en": "Start",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "playHubTitle",
+    "fr": "Que voulez-vous apprendre ?",
+    "en": "What do you want to learn?",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "playSubtitle",
+    "fr": "Entraînons-nous pendant deux minutes",
+    "en": "Let's practice for two minutes",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "playTitle",
+    "fr": "Défis",
+    "en": "Challenges",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "practiceDescription",
+    "fr": "Testez vos réflexes avec nos défis pratiques de 2 minutes.",
+    "en": "Test your reflexes with our 2-minute practical challenges.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "putIntoPractice",
+    "fr": "Mettre en pratique",
+    "en": "Put into practice",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "readingTime",
+    "fr": "{minutes} de lecture",
+    "en": "{minutes} min read",
+    "description": "Reading time label, minutes placeholder",
+    "placeholders": "minutes"
+  },
+  {
+    "key": "resourceLabel",
+    "fr": "Ressource",
+    "en": "Resource",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "resourcesHeroSubtitle",
+    "fr": "Des guides courts et pratiques pour décrypter le numérique au quotidien.",
+    "en": "Short, practical guides to decipher digital life daily.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "resourcesHeroTitle",
+    "fr": "Comprendre pour se protéger",
+    "en": "Understand to protect yourself",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "resourcesTitle",
+    "fr": "Ressources",
+    "en": "Resources",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "resultClose",
+    "fr": "Fermer",
+    "en": "Close",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "resultLearnMore",
+    "fr": "Comprendre davantage",
+    "en": "Understand more",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "resultObservedLabel",
+    "fr": "Ce que LUCIDE a observé",
+    "en": "What LUCIDE observed",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "resultShare",
+    "fr": "Partager à un proche",
+    "en": "Share with someone",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "resultTitle",
+    "fr": "Qu'avons-nous trouvé ?",
+    "en": "What did we find?",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "resultTrySimilar",
+    "fr": "Essayer un exercice similaire",
+    "en": "Try a similar exercise",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "sessionCompletedTitle",
+    "fr": "Bravo ! Session terminée",
+    "en": "Well done! Session completed",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "sessionSkillsIntro",
+    "fr": "Voici les réflexes et compétences que vous avez renforcés :",
+    "en": "Here are the reflexes and skills you've strengthened:",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "settingsTitle",
+    "fr": "Paramètres",
+    "en": "Settings",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "shareLinkCopied",
+    "fr": "Lien de partage copié.",
+    "en": "Share link copied.",
+    "description": "Snackbar message when a share link has been copied to clipboard",
+    "placeholders": ""
+  },
+  {
+    "key": "skillCognitiveBiases",
+    "fr": "Biais cognitifs",
+    "en": "Cognitive biases",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "skillImagesDeepfakes",
+    "fr": "Images & deepfakes",
+    "en": "Images & deepfakes",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "skillReliableSources",
+    "fr": "Sources fiables",
+    "en": "Reliable sources",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "skillResponsibleSharing",
+    "fr": "Partage responsable",
+    "en": "Responsible sharing",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "systemDefault",
+    "fr": "Système (par défaut)",
+    "en": "System (default)",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "tipFallback",
+    "fr": "Les émotions fortes dans un titre sont souvent un indice de manipulation.",
+    "en": "Strong emotions in a headline are often a sign of manipulation.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "tipLabel",
+    "fr": "Le saviez-vous ?",
+    "en": "Did you know?",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "tipLearnMore",
+    "fr": "Découvrir pourquoi",
+    "en": "Learn why",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "twoComplementaryPaths",
+    "fr": "Deux parcours complémentaires pour affûter vos réflexes.",
+    "en": "Two complementary paths to sharpen your skills.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "twoMinutesTraining",
+    "fr": "2 min d'entraînement.",
+    "en": "2 min training.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "verificationAndCriticalThinking",
+    "fr": "Vérification et esprit critique",
+    "en": "Verification and critical thinking",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "verifyButton",
+    "fr": "Vérifier",
+    "en": "Verify",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "verifyHelpText",
+    "fr": "Vérifiez une image, un lien ou une actualité.",
+    "en": "Check an image, a link or a news item.",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "verifySubtitle",
+    "fr": "Un doute ? Regardons cela ensemble",
+    "en": "Not sure? Let's look at this together",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "verifyTitle",
+    "fr": "Vérifier une information",
+    "en": "Verify information",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "whatYouWillWorkOn",
+    "fr": "Ce que vous allez travailler",
+    "en": "What you will work on",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "whatsappAnalysisMessage",
+    "fr": "🔍 LUCIDE a analysé votre contenu :\n\n• Source : Inconnue / non vérifiable\n• Image : Incohérences de lumière majeures\n• Conclusion : Cette image a été générée par une IA.\n\nPrenez soin de vérifier avant de transférer à d'autres proches !",
+    "en": "🔍 LUCIDE analyzed your content:\n\n• Source: Unknown / not verifiable\n• Image: Major lighting inconsistencies\n• Conclusion: This image was generated by AI.\n\nPlease verify before forwarding to others!",
+    "description": "Analysis summary text used when sharing analysis via mock WhatsApp",
+    "placeholders": ""
+  },
+  {
+    "key": "whatsappInputHint",
+    "fr": "Transférez un message ou un lien...",
+    "en": "Forward a message or a link...",
+    "description": "Hint text for WhatsApp mock input",
+    "placeholders": ""
+  },
+  {
+    "key": "whatsappTitle",
+    "fr": "LUCIDE Vérification",
+    "en": "LUCIDE Verification",
+    "description": "",
+    "placeholders": ""
+  },
+  {
+    "key": "whatsappUserSampleMessage",
+    "fr": "Transfert d'un message reçu :\n\"Regarde cette photo extraordinaire, un dragon dans le ciel à Paris !\" https://example.org/photo-dragon",
+    "en": "Forwarded message received:\n\"Look at this amazing photo, a dragon in the sky over Paris!\" https://example.org/photo-dragon",
+    "description": "Sample message shown in the WhatsApp mock screen to illustrate forwarded content",
+    "placeholders": ""
+  }
+]

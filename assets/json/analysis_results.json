@@ -1,0 +1,164 @@
+[
+  {
+    "id": "r1",
+    "confidence": "uncertain",
+    "conclusion": "On n'est pas sûrs. Voici pourquoi on hésite.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Source",
+        "description": "On ne connaît pas bien ce site. Il n'est pas cité par les médias habituels."
+      },
+      {
+        "icon": "image",
+        "title": "Image",
+        "description": "Les ombres et la lumière ne collent pas. Ça ne ressemble pas à une vraie photo."
+      },
+      {
+        "icon": "language",
+        "title": "Contexte",
+        "description": "Personne d'autre ne parle de cette info. Si elle était importante, d'autres médias en feraient mention."
+      },
+      {
+        "icon": "visibility",
+        "title": "Ce que LUCIDE a observé",
+        "description": "Plusieurs petits détails nous font penser que cette image a été retouchée ou fabriquée."
+      }
+    ]
+  },
+  {
+    "id": "r2",
+    "confidence": "high",
+    "conclusion": "Cette info semble fiable d'après nos vérifications.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Source",
+        "description": "Le site est connu. L'article est signé et les sources sont citées."
+      },
+      {
+        "icon": "image",
+        "title": "Image",
+        "description": "La photo est cohérente. Rien d'anormal dans les ombres ou les détails."
+      },
+      {
+        "icon": "language",
+        "title": "Contexte",
+        "description": "Plusieurs médias indépendants racontent la même chose. Ils ont les mêmes sources."
+      },
+      {
+        "icon": "visibility",
+        "title": "Ce que LUCIDE a observé",
+        "description": "Tout est cohérent. On n'a vu aucun signe de trucage."
+      }
+    ]
+  },
+  {
+    "id": "r3",
+    "confidence": "uncertain",
+    "conclusion": "Mieux vaut être prudents avant de partager.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Source",
+        "description": "On n'arrive pas à savoir qui publie ça. Il n'y a ni auteur ni nom d'organisme."
+      },
+      {
+        "icon": "image",
+        "title": "Image",
+        "description": "La photo date de plusieurs années. On l'a ressortie pour parler d'un événement récent."
+      },
+      {
+        "icon": "language",
+        "title": "Contexte",
+        "description": "Ce qui est raconté ne correspond pas à ce que disent les sources vérifiées."
+      },
+      {
+        "icon": "visibility",
+        "title": "Ce que LUCIDE a observé",
+        "description": "Source inconnue + vieille photo réutilisée = il faut vérifier avant de partager."
+      }
+    ]
+  },
+  {
+    "id": "r4",
+    "confidence": "high",
+    "conclusion": "Tout semble cohérent. Cette info a l'air authentique.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Source",
+        "description": "L'info vient d'un organisme officiel. On peut retrouver leurs publications en ligne."
+      },
+      {
+        "icon": "image",
+        "title": "Image",
+        "description": "La photo correspond à ce qu'on voit dans les archives de cet événement."
+      },
+      {
+        "icon": "language",
+        "title": "Contexte",
+        "description": "Ce qui est dit est confirmé par plusieurs sites de vérification."
+      },
+      {
+        "icon": "visibility",
+        "title": "Ce que LUCIDE a observé",
+        "description": "On n'a trouvé aucun indice de modification. Rien ne semble suspect."
+      }
+    ]
+  },
+  {
+    "id": "r5",
+    "confidence": "uncertain",
+    "conclusion": "On conseille la prudence : certains éléments ne sont pas clairs.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Source",
+        "description": "Le site est récent. On ne connaît pas son histoire ni son sérieux."
+      },
+      {
+        "icon": "image",
+        "title": "Image",
+        "description": "Les informations techniques de la photo montrent qu'elle a été modifiée."
+      },
+      {
+        "icon": "language",
+        "title": "Contexte",
+        "description": "Le ton est très émotionnel. C'est une technique fréquente pour faire partager sans réfléchir."
+      },
+      {
+        "icon": "visibility",
+        "title": "Ce que LUCIDE a observé",
+        "description": "On vous conseille d'aller voir un site de vérification avant de partager."
+      }
+    ]
+  },
+  {
+    "id": "r6",
+    "confidence": "high",
+    "conclusion": "Cette info nous paraît fiable. Les sources concordent.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Source",
+        "description": "L'article est signé par un journaliste qui écrit régulièrement dans ce média."
+      },
+      {
+        "icon": "image",
+        "title": "Image",
+        "description": "La photo vient d'une agence de presse. Elle correspond bien à ce qui est décrit."
+      },
+      {
+        "icon": "language",
+        "title": "Contexte",
+        "description": "Le ton est neutre. Les affirmations sont appuyées par des chiffres et des sources."
+      },
+      {
+        "icon": "visibility",
+        "title": "Ce que LUCIDE a observé",
+        "description": "Tous les éléments se tiennent. On n'a rien vu qui puisse faire douter."
+      }
+    ]
+  }
+]

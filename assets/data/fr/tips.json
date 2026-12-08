@@ -1,0 +1,52 @@
+[
+  {
+    "id": "t1",
+    "text": "Un titre qui joue sur la peur ou la colère est un signal. Prenez du recul.",
+    "articleId": "a5"
+  },
+  {
+    "id": "t2",
+    "text": "Avant de partager une photo, regardez les mains et le décor. Les défauts s'y cachent souvent.",
+    "articleId": "a1"
+  },
+  {
+    "id": "t3",
+    "text": "Un site sérieux donne toujours le nom de ses auteurs et ses sources.",
+    "articleId": "a4"
+  },
+  {
+    "id": "t4",
+    "text": "Les biais cognitifs ? On y est tous sensibles, même les experts.",
+    "articleId": "a2"
+  },
+  {
+    "id": "t5",
+    "text": "Une info trop choquante pour être vraie ? Méfiez-vous, c'est souvent le cas.",
+    "articleId": "a5"
+  },
+  {
+    "id": "t6",
+    "text": "Une recherche d'image inversée (Google Lens) vous dit si une photo a déjà circulé.",
+    "articleId": "a1"
+  },
+  {
+    "id": "t7",
+    "text": "« Partagez vite avant la censure » : c'est pour vous presser. Prenez votre temps.",
+    "articleId": "a5"
+  },
+  {
+    "id": "t8",
+    "text": "Dans une vidéo suspecte, regardez les clignements des yeux. S'ils sont bizarres, méfiez-vous.",
+    "articleId": "a3"
+  },
+  {
+    "id": "t9",
+    "text": "Attendez une journée avant de partager une info qui vous choque.",
+    "articleId": "a5"
+  },
+  {
+    "id": "t10",
+    "text": "Des sites comme AFP Factuel ou Les Décodeurs vérifient les infos gratuitement.",
+    "articleId": "a4"
+  }
+]

@@ -1,0 +1,12 @@
+# Ajoutez ces lignes dans votre pubspec.yaml :
+
+dependencies:
+  # --- Nouveaux (V2) ---
+  path_provider: ^2.1.2
+  crypto: ^3.0.3
+
+flutter:
+  assets:
+    - assets/data/fr/
+    - assets/data/fon/
+    - assets/data/yoruba/

@@ -1,0 +1,278 @@
+[
+  {
+    "id": "c1",
+    "question": "Ni aworan kan, ojiji ti iwa naa lọ si apa osi. Ṣugbọn ojiji igi lẹhin rẹ lọ si apa ọtun. Kini eleyi sọ fun ọ?",
+    "indiceLabel": "Ṣe akiyesi aworan kan",
+    "illustrationAsset": "assets/illustrations/senior_loading_analysis_phone_clock_icon_realtime_v2.svg",
+    "options": [
+      {
+        "id": "c1a",
+        "label": "Nitootọ fọto naa jẹ otitọ. Awọn ojiji le yipada pẹlu akoko."
+      },
+      {
+        "id": "c1b",
+        "label": "Eyi jẹ ami kan pe fọto le ti yipada tabi ti a ṣe."
+      },
+      {
+        "id": "c1c",
+        "label": "O kan da lori oju ojo ni akoko fọto naa."
+      }
+    ],
+    "correctOptionId": "c1b",
+    "explanation": "Ni igbesi aye gidi, imọlẹ wa lati ọna kan nikan. Ti awọn ojiji ba lọ ni awọn itọnisọna oriṣiriṣi, eyi jẹ nigbagbogbo ami kan pe ọpọlọpọ awọn aworan ti a ti papọ pọ. Eyi jẹ ami alailẹgbẹ ti fọto iro kan.",
+    "articleId": "a1"
+  },
+  {
+    "id": "c2",
+    "question": "O rii fidio kan nibiti eniyan kan sọ awọn nkan iyalẹnu. Fidio naa ti pin ni igba 10,000. Kini ohun akọkọ lati ṣe?",
+    "indiceLabel": "Ṣayẹwo orisun kan",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "options": [
+      {
+        "id": "c2a",
+        "label": "Mo pin lẹsẹkẹsẹ pẹlu awọn ololufẹ mi lati kilọ fun wọn."
+      },
+      {
+        "id": "c2b",
+        "label": "Mo n ṣayẹwo lati rii boya eyikeyi media olokiki kan tun n sọrọ nipa rẹ."
+      },
+      {
+        "id": "c2c",
+        "label": "Mo sọ fun ara mi pe ti ọpọlọpọ eniyan ba ti pin, o gbọdọ jẹ otitọ."
+      }
+    ],
+    "correctOptionId": "c2b",
+    "explanation": "Awọn nọmba ti mọlẹbi tumo si ohunkohun. Awọn iroyin iro le lọ gbogun ti yarayara. Idahun ti o pe: wa boya iwe iroyin pataki kan jẹrisi alaye naa.",
+    "articleId": "a4"
+  },
+  {
+    "id": "c3",
+    "question": "Akọle kan sọ pe: \"AKIRAYAN - Oògùn yii npa! Pinpin ṣaaju ihamon!\" Kini o yẹ ki o sọ fun ọ?",
+    "indiceLabel": "Spotting imolara ifọwọyi",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c3a",
+        "label": "Ọrọ URGENT jẹri pe eyi jẹ itaniji ilera gidi."
+      },
+      {
+        "id": "c3b",
+        "label": "Ipe lati pin ni kiakia “ṣaaju ihamon” jẹ ẹgẹ lati ṣe idiwọ ijẹrisi."
+      },
+      {
+        "id": "c3c",
+        "label": "Awọn ewu gidi jẹ ami ifihan nigbagbogbo bi eleyi."
+      }
+    ],
+    "correctOptionId": "c3b",
+    "explanation": "Nigbati o ba wa ni titẹ ati halẹ pẹlu “ihamọ,” ohun ti o fẹ gaan ni fun ọ lati pin laisi ironu. Gba akoko lati lọ si oju opo wẹẹbu ilera osise kan.",
+    "articleId": "a5"
+  },
+  {
+    "id": "c4",
+    "question": "Nínú fídíò kan, olùgbéjáde kìí ṣe ìfọ́jú, tàbí kí ó fọ́ lọ́pọ̀ ìgbà. Kí ni èyí lè fi hàn?",
+    "indiceLabel": "Ṣe idanimọ aworan ti o ṣẹda",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c4a",
+        "label": "O ni idojukọ pupọ, iyẹn jẹ deede."
+      },
+      {
+        "id": "c4b",
+        "label": "Boya o jẹ fidio ti a ṣe ẹrọ kọmputa."
+      },
+      {
+        "id": "c4c",
+        "label": "Didara aworan le yi irisi awọn oju pada."
+      }
+    ],
+    "correctOptionId": "c4b",
+    "explanation": "Awọn fidio ti a ṣe Kọmputa nigbagbogbo ni iṣoro lati ṣafarawe awọn afọju adayeba. Ti o ba ti ni afikun awọn egbegbe ti awọn oju ti wa ni gaara tabi ohun ayipada, yi jẹ pataki kan Atọka.",
+    "articleId": "a3"
+  },
+  {
+    "id": "c5",
+    "question": "O n ka alaye ti o ni itaniji. O mọ pe o ti ronu ohun kanna. Iru irẹjẹ wo ni o le ni ipa lori idajọ rẹ?",
+    "indiceLabel": "Ṣe idanimọ awọn aiṣedeede imọ",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "options": [
+      {
+        "id": "c5a",
+        "label": "Iyatọ ijẹrisi: a ni irọrun diẹ sii gbagbọ ohun ti o jẹrisi awọn imọran wa."
+      },
+      {
+        "id": "c5b",
+        "label": "Iyatọ aratuntun: alaye aipẹ jẹ igbẹkẹle diẹ sii nigbagbogbo."
+      },
+      {
+        "id": "c5c",
+        "label": "Iyatọ iranti: awọn otitọ atijọ ko ni idaniloju ju awọn ti aipẹ lọ."
+      }
+    ],
+    "correctOptionId": "c5a",
+    "explanation": "Ọpọlọ wa fẹran lati jẹri ni ẹtọ. Bi abajade, a gba alaye ti o lọ si ọna wa ni yarayara. Ifiweranṣẹ naa: beere lọwọ ararẹ “Kini ti MO ba wa ẹri si ilodi si?”",
+    "articleId": "a2"
+  },
+  {
+    "id": "c6",
+    "question": "Fọto iyalẹnu kan n kaakiri. O ṣe wiwa aworan yiyipada ki o ṣe iwari pe o jẹ ọmọ ọdun 5. Kini o pari?",
+    "indiceLabel": "Ṣayẹwo orisun kan",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c6a",
+        "label": "A le lo fọto atijọ lati jẹ ki awọn eniyan gbagbọ ninu iṣẹlẹ aipẹ kan."
+      },
+      {
+        "id": "c6b",
+        "label": "Laibikita ọjọ naa, fọto naa wulo ti ipo naa ba jọra."
+      },
+      {
+        "id": "c6c",
+        "label": "Wiwa aworan yiyipada ko ṣe igbẹkẹle, Emi ko mọ."
+      }
+    ],
+    "correctOptionId": "c6a",
+    "explanation": "Eyi jẹ ẹtan ti o wọpọ pupọ: mimu fọto atijọ jade lati ṣe afihan awọn iroyin eke. Google Lens tabi TinEye jẹ awọn irinṣẹ ọfẹ lati ṣayẹwo eyi ni iṣẹju-aaya.",
+    "articleId": "a4"
+  },
+  {
+    "id": "c7",
+    "question": "Ninu aworan kọmputa ti a ṣe, awọn ọwọ nigbakan ni awọn ika 6 tabi awọn apẹrẹ ti ko dara. Fun kini ?",
+    "indiceLabel": "Ṣe idanimọ aworan ti o ṣẹda",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c7a",
+        "label": "Awọn kọnputa ni iṣoro lati fa ọwọ ni deede. Eyi jẹ aṣiṣe ti o wọpọ."
+      },
+      {
+        "id": "c7b",
+        "label": "Awọn oṣere ṣafikun awọn ika ọwọ lati ṣe akiyesi."
+      },
+      {
+        "id": "c7c",
+        "label": "O jẹ ofin iṣẹ ọna, awọn ọwọ ti mọọmọ ṣe aṣa."
+      }
+    ],
+    "correctOptionId": "c7a",
+    "explanation": "Ọwọ ni o ṣoro fun kọnputa lati ṣe afarawe: awọn ika ọwọ, awọn isẹpo, awọn ipo ... Eyi jẹ alaye lati ṣayẹwo nigbagbogbo. Ti ọwọ kan ba dabi ajeji si ọ, ṣọra.",
+    "articleId": "a1"
+  },
+  {
+    "id": "c8",
+    "question": "Iwe akọọlẹ aipẹ kan ṣe atẹjade awọn dosinni ti awọn ifiranṣẹ fun ọjọ kan, gbogbo wọn lori koko iṣelu kanna. Kini eleyi daba?",
+    "indiceLabel": "Aami iro iroyin",
+    "illustrationAsset": "assets/illustrations/senior_watching_video_media_phone_attentive_expression_v2.svg",
+    "options": [
+      {
+        "id": "c8a",
+        "label": "O kan jẹ iyaragaga pupọ, ko si nkankan dani."
+      },
+      {
+        "id": "c8b",
+        "label": "O le jẹ iroyin iro tabi ipolongo ti a ṣeto."
+      },
+      {
+        "id": "c8c",
+        "label": "Awọn iroyin titun ti wa ni igba diẹ išẹ ti."
+      }
+    ],
+    "correctOptionId": "c8b",
+    "explanation": "Laipẹ kan, ti nṣiṣe lọwọ pupọ ati akọọlẹ onija jẹ ifihan agbara kan. Nigba miiran awọn ẹgbẹ ṣẹda ọpọlọpọ awọn iroyin iro lati fun iruju ti gbogbo eniyan ro bi wọn. Ṣọra fun awọn ero ti o dabi iṣọkan pupọ.",
+    "articleId": "a6"
+  },
+  {
+    "id": "c9",
+    "question": "O n ka alaye kanna ni awọn nkan oriṣiriṣi mẹta. O di diẹ sii ati siwaju sii ni idaniloju pe otitọ ni. Ohun ti lasan ni ere?",
+    "indiceLabel": "Ṣe idanimọ awọn aiṣedeede imọ",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "options": [
+      {
+        "id": "c9a",
+        "label": "Ipa atunwi: diẹ sii ti a rii alaye, diẹ sii o dabi otitọ si wa."
+      },
+      {
+        "id": "c9b",
+        "label": "Awọn orisun oriṣiriṣi mẹta gbọdọ jẹ igbẹkẹle."
+      },
+      {
+        "id": "c9c",
+        "label": "Ti ọpọlọpọ eniyan ba sọ, nitori pe o jẹ otitọ."
+      }
+    ],
+    "correctOptionId": "c9a",
+    "explanation": "Ọpọlọ wa jẹ ki ara rẹ ni itusilẹ nipasẹ atunwi. Alaye ti a rii ni igba mẹta dabi diẹ sii ni igbẹkẹle si wa. Iwadi alaye n lo abosi yii nipasẹ awọn nẹtiwọọki iṣan omi pẹlu awọn ifiranṣẹ kanna.",
+    "articleId": "a2"
+  },
+  {
+    "id": "c10",
+    "question": "Aaye kan ṣe atẹjade nkan ti o ni aniyan, ṣugbọn laisi orukọ onkọwe tabi awọn orisun. Kini o n ṣe ?",
+    "indiceLabel": "Ṣayẹwo orisun kan",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c10a",
+        "label": "Nigba miiran awọn onkọwe fẹ lati wa ni ailorukọ, iyẹn jẹ deede."
+      },
+      {
+        "id": "c10b",
+        "label": "Mo n mu fun pọ ati ki o wa awọn orisun miiran."
+      },
+      {
+        "id": "c10c",
+        "label": "Aaye ti o ṣe atẹjade ọpọlọpọ awọn nkan jẹ igbẹkẹle."
+      }
+    ],
+    "correctOptionId": "c10b",
+    "explanation": "Nkan ti o dara ti fowo si ati tọka awọn orisun rẹ. Ti ko ba ṣe bẹ, o jẹ asia pupa kan. Lọ si AFP Factual tabi Décoders lati ṣayẹwo.",
+    "articleId": "a4"
+  },
+  {
+    "id": "c11",
+    "question": "Fidio kan fihan oloselu kan ti o sọ nkan ti o ni itiju. Ṣugbọn awọn ète rẹ ko ni ibamu pẹlu awọn ọrọ naa. Kini eyi le fi pamọ?",
+    "indiceLabel": "Ṣe idanimọ aworan ti o ṣẹda",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c11a",
+        "label": "O ṣee ṣe iṣoro asopọ kan ti o yi ohun naa pada."
+      },
+      {
+        "id": "c11b",
+        "label": "O le jẹ fidio iro, iro jin."
+      },
+      {
+        "id": "c11c",
+        "label": "Awọn fidio fisinuirindigbindigbin nigbagbogbo ni iru abawọn."
+      }
+    ],
+    "correctOptionId": "c11b",
+    "explanation": "Aafo laarin awọn ète ati ohun jẹ ami Ayebaye ti fidio afọwọyi. Tun wo awọn oju ati awọn egbegbe ti oju. Ti o ba ti ọpọ awọn amọran opoplopo soke, ṣọra.",
+    "articleId": "a3"
+  },
+  {
+    "id": "c12",
+    "question": "Nkan kan fọwọkan ọkan rẹ o si jẹ ki o fẹ pin lẹsẹkẹsẹ. Kini iwa ti o dara julọ?",
+    "indiceLabel": "Spotting imolara ifọwọyi",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      {
+        "id": "c12a",
+        "label": "Ti o ba gbe mi, o jẹ nitori alaye naa ṣe pataki. Emi yoo pin lẹsẹkẹsẹ."
+      },
+      {
+        "id": "c12b",
+        "label": "Mo gba akoko lati ṣayẹwo ṣaaju pinpin, paapaa ti MO ba fẹ fesi."
+      },
+      {
+        "id": "c12c",
+        "label": "Emi ko pin awọn iroyin gbigbe, o jẹ eke nigbagbogbo."
+      }
+    ],
+    "correctOptionId": "c12b",
+    "explanation": "Awọn iroyin iro nigbagbogbo ṣiṣẹ lori awọn ẹdun. Ti o ba ti gbe, bayi ni akoko lati duro. Gba awọn wakati 24. Alaye gidi yoo wa titi di ọla.",
+    "articleId": "a5"
+  }
+]

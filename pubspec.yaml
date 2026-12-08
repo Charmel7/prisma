@@ -1,0 +1,53 @@
+name: prisma
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  audioplayers: ^5.2.1
+  http: ^1.2.0
+  crypto: ^3.0.3
+  path_provider: ^2.1.2
+  flutter_svg: ^2.0.9
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/lucide-icon-1024-bg-light.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  generate: true
+
+  assets:
+    - assets/illustrations/
+    - assets/json/
+    - assets/icons/
+    - assets/data/fr/
+    - assets/data/fon/
+    - assets/data/yoruba/
+
+  fonts:
+    - family: AtkinsonHyperlegible
+      fonts:
+        - asset: assets/fonts/atkinson_hyperlegible/AtkinsonHyperlegible-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/atkinson_hyperlegible/AtkinsonHyperlegible-Bold.ttf
+          weight: 700

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "r1",
+    "confidence": "uncertain",
+    "conclusion": "A ko da wa loju. Eyi ni idi ti a ṣe ṣiyemeji.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Orisun",
+        "description": "A ko mọ aaye yii daradara. O ti wa ni ko sọ nipa awọn ibùgbé media."
+      },
+      {
+        "icon": "image",
+        "title": "Aworan",
+        "description": "Awọn ojiji ati ina ko baramu. Ko dabi fọto gidi kan."
+      },
+      {
+        "icon": "language",
+        "title": "Atokọ",
+        "description": "Ko si ẹlomiran ti n sọrọ nipa alaye yii. Ti o ba jẹ pataki, awọn media miiran yoo jabo lori rẹ."
+      },
+      {
+        "icon": "visibility",
+        "title": "Ohun ti LUCIDE woye",
+        "description": "Awọn alaye kekere pupọ jẹ ki a ro pe aworan yii ti tun ṣe tabi ṣe."
+      }
+    ]
+  },
+  {
+    "id": "r2",
+    "confidence": "high",
+    "conclusion": "Alaye yii dabi ẹni pe o gbẹkẹle ni ibamu si awọn sọwedowo wa.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Orisun",
+        "description": "Aaye naa mọ. Nkan naa ti fowo si ati pe awọn orisun ti tọka si."
+      },
+      {
+        "icon": "image",
+        "title": "Aworan",
+        "description": "Fọto naa jẹ ibamu. Ko si ohun dani ninu awọn ojiji tabi awọn alaye."
+      },
+      {
+        "icon": "language",
+        "title": "Atokọ",
+        "description": "Orisirisi awọn ominira media sọ ohun kanna. Wọn ni awọn orisun kanna."
+      },
+      {
+        "icon": "visibility",
+        "title": "Ohun ti LUCIDE woye",
+        "description": "Ohun gbogbo ni ibamu. A ko ri ami ti rigging."
+      }
+    ]
+  },
+  {
+    "id": "r3",
+    "confidence": "uncertain",
+    "conclusion": "Dara julọ lati ṣọra ṣaaju pinpin.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Orisun",
+        "description": "A ko le mọ ẹniti o ṣe atẹjade eyi. Ko si onkowe tabi orukọ agbari."
+      },
+      {
+        "icon": "image",
+        "title": "Aworan",
+        "description": "Fọto jẹ ọdun pupọ. A mu jade lati sọrọ nipa iṣẹlẹ kan laipe."
+      },
+      {
+        "icon": "language",
+        "title": "Atokọ",
+        "description": "Ohun ti a n sọ ko ṣe deede si ohun ti awọn orisun ti a rii daju sọ."
+      },
+      {
+        "icon": "visibility",
+        "title": "Ohun ti LUCIDE woye",
+        "description": "Orisun aimọ + Fọto ti a tun lo atijọ = ṣayẹwo ṣaaju pinpin."
+      }
+    ]
+  },
+  {
+    "id": "r4",
+    "confidence": "high",
+    "conclusion": "Ohun gbogbo dabi ibamu. Alaye yii dabi ojulowo.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Orisun",
+        "description": "Alaye naa wa lati ile-iṣẹ osise kan. Awọn atẹjade wọn le wa lori ayelujara."
+      },
+      {
+        "icon": "image",
+        "title": "Aworan",
+        "description": "Fọto naa baamu ohun ti a rii ninu awọn ibi ipamọ ti iṣẹlẹ yii."
+      },
+      {
+        "icon": "language",
+        "title": "Atokọ",
+        "description": "Ohun ti a sọ ni idaniloju nipasẹ awọn aaye ijẹrisi pupọ."
+      },
+      {
+        "icon": "visibility",
+        "title": "Ohun ti LUCIDE woye",
+        "description": "Ko si ẹri iyipada ti a rii. Ko si ohun ti o dabi ifura."
+      }
+    ]
+  },
+  {
+    "id": "r5",
+    "confidence": "uncertain",
+    "conclusion": "A ni imọran iṣọra: diẹ ninu awọn eroja ko han.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Orisun",
+        "description": "Ojula jẹ laipe. A ko mọ itan rẹ tabi pataki rẹ."
+      },
+      {
+        "icon": "image",
+        "title": "Aworan",
+        "description": "Alaye imọ-ẹrọ ninu fọto fihan pe o ti yipada."
+      },
+      {
+        "icon": "language",
+        "title": "Atokọ",
+        "description": "Ohun orin jẹ ẹdun pupọ. Eyi jẹ ilana ti o wọpọ fun pinpin laisi ero."
+      },
+      {
+        "icon": "visibility",
+        "title": "Ohun ti LUCIDE woye",
+        "description": "A gba ọ ni imọran lati ṣabẹwo si aaye ijẹrisi ṣaaju pinpin."
+      }
+    ]
+  },
+  {
+    "id": "r6",
+    "confidence": "high",
+    "conclusion": "Alaye yii dabi ẹni pe o gbẹkẹle wa. Awọn orisun gba.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "Orisun",
+        "description": "Nkan naa ti fowo si nipasẹ onise iroyin ti o kọ nigbagbogbo ni media yii."
+      },
+      {
+        "icon": "image",
+        "title": "Aworan",
+        "description": "Fọto naa wa lati ile-iṣẹ atẹjade kan. O ni ibamu daradara si ohun ti a ṣapejuwe."
+      },
+      {
+        "icon": "language",
+        "title": "Atokọ",
+        "description": "Ohun orin jẹ didoju. Awọn ẹtọ ni atilẹyin nipasẹ awọn isiro ati awọn orisun."
+      },
+      {
+        "icon": "visibility",
+        "title": "Ohun ti LUCIDE woye",
+        "description": "Gbogbo awọn eroja ni ibamu. A ko rii ohunkohun ti o le fa iyemeji."
+      }
+    ]
+  }
+]

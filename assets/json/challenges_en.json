@@ -1,0 +1,170 @@
+[
+  {
+    "id": "c1",
+    "question": "In a photo, the person's shadow goes left. But the tree behind them has a shadow going right. What does this tell you?",
+    "indiceLabel": "Examine an image",
+    "illustrationAsset": "assets/illustrations/senior_loading_analysis_phone_clock_icon_realtime_v2.svg",
+    "options": [
+      { "id": "c1a", "label": "The photo is probably real. Shadows can change with the time of day." },
+      { "id": "c1b", "label": "It's a sign the photo may have been edited or faked." },
+      { "id": "c1c", "label": "It just depends on the weather when the photo was taken." }
+    ],
+    "correctOptionId": "c1b",
+    "explanation": "In real life, light comes from one direction. If shadows point different ways, it's often a sign that several images have been pasted together. It's a classic sign of a fake photo.",
+    "articleId": "a1"
+  },
+  {
+    "id": "c2",
+    "question": "You see a video of a famous person saying shocking things. It's been shared 10,000 times. What's the first thing you do?",
+    "indiceLabel": "Check a source",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "options": [
+      { "id": "c2a", "label": "I share it right away to warn my friends and family." },
+      { "id": "c2b", "label": "I check if well-known media are also reporting it." },
+      { "id": "c2c", "label": "I figure if that many people shared it, it must be true." }
+    ],
+    "correctOptionId": "c2b",
+    "explanation": "The number of shares doesn't mean anything. A fake story can go viral very fast. The right reaction is to look for a reputable news source confirming it.",
+    "articleId": "a4"
+  },
+  {
+    "id": "c3",
+    "question": "A headline says: \"URGENT – This drug kills! Share before censorship!\" What should worry you?",
+    "indiceLabel": "Spot emotional manipulation",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c3a", "label": "The word URGENT proves it's a real health alert." },
+      { "id": "c3b", "label": "The call to share fast \"before censorship\" is a trick to stop you from checking." },
+      { "id": "c3c", "label": "Real dangers are always announced this way." }
+    ],
+    "correctOptionId": "c3b",
+    "explanation": "When you're rushed and threatened with \"censorship,\" the goal is to make you share without thinking. Take time to check an official health site instead.",
+    "articleId": "a5"
+  },
+  {
+    "id": "c4",
+    "question": "In a video, the presenter barely blinks, or blinks in an irregular way. What could this mean?",
+    "indiceLabel": "Identify a generated image",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c4a", "label": "They were very focused. That's normal." },
+      { "id": "c4b", "label": "It might be a video faked by a computer." },
+      { "id": "c4c", "label": "Video quality can change how eyes look." }
+    ],
+    "correctOptionId": "c4b",
+    "explanation": "Computer-faked videos often have trouble copying natural blinking. If edges of the face are blurry or the voice is off, that's a serious clue too.",
+    "articleId": "a3"
+  },
+  {
+    "id": "c5",
+    "question": "You read an alarming piece of information. You realize you already thought the same thing. Which bias could be at play?",
+    "indiceLabel": "Spot cognitive biases",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "options": [
+      { "id": "c5a", "label": "Confirmation bias: we believe things that confirm our existing ideas." },
+      { "id": "c5b", "label": "Novelty bias: new information is always more reliable." },
+      { "id": "c5c", "label": "Memory bias: older facts are less reliable than recent ones." }
+    ],
+    "correctOptionId": "c5a",
+    "explanation": "Our brain likes to be right. So we accept information that agrees with us more easily. The reflex: ask yourself \"what if I looked for evidence to the contrary?\"",
+    "articleId": "a2"
+  },
+  {
+    "id": "c6",
+    "question": "A dramatic photo is circulating. You do a reverse image search and discover it's from 5 years ago. What do you conclude?",
+    "indiceLabel": "Check a source",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c6a", "label": "Someone might be using an old photo to make it look like a recent event." },
+      { "id": "c6b", "label": "The date doesn't matter – the photo is still valid if the situation is similar." },
+      { "id": "c6c", "label": "Reverse image search is not reliable. I'll ignore it." }
+    ],
+    "correctOptionId": "c6a",
+    "explanation": "This is a very common trick: reusing an old photo to illustrate a fake current story. Google Lens or TinEye are free tools that can check this in seconds.",
+    "articleId": "a4"
+  },
+  {
+    "id": "c7",
+    "question": "In a computer-made image, hands sometimes have 6 fingers or strange shapes. Why?",
+    "indiceLabel": "Identify a generated image",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c7a", "label": "Computers have trouble drawing hands correctly. It's a common mistake." },
+      { "id": "c7b", "label": "Artists add extra fingers on purpose to stand out." },
+      { "id": "c7c", "label": "It's an artistic rule. Hands are deliberately stylized." }
+    ],
+    "correctOptionId": "c7a",
+    "explanation": "Hands are hard for computers to get right: fingers, joints, positions... It's a detail to always check. If a hand looks odd, be cautious.",
+    "articleId": "a1"
+  },
+  {
+    "id": "c8",
+    "question": "A very recent account posts dozens of messages a day, all about the same political issue. What does this suggest?",
+    "indiceLabel": "Spot fake accounts",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c8a", "label": "It's just a very active enthusiast. Nothing unusual." },
+      { "id": "c8b", "label": "It could be a fake account or an organized campaign." },
+      { "id": "c8c", "label": "New accounts are always more engaged." }
+    ],
+    "correctOptionId": "c8b",
+    "explanation": "A new account that's very active and one-sided is a signal. Sometimes groups create many fake accounts to give the illusion that everyone thinks like them. Be wary of opinions that seem too unanimous.",
+    "articleId": "a6"
+  },
+  {
+    "id": "c9",
+    "question": "You read the same information in three different articles. You become more and more convinced it's true. Which phenomenon is at work?",
+    "indiceLabel": "Spot cognitive biases",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "options": [
+      { "id": "c9a", "label": "The repetition effect: the more we see something, the more true it seems." },
+      { "id": "c9b", "label": "Three different sources means it must be reliable." },
+      { "id": "c9c", "label": "If many people say it, it must be true." }
+    ],
+    "correctOptionId": "c9a",
+    "explanation": "Our brain is swayed by repetition. An idea seen three times feels more credible. Disinformation exploits this bias by flooding social media with the same messages.",
+    "articleId": "a2"
+  },
+  {
+    "id": "c10",
+    "question": "A site publishes an alarming article, but with no author name or sources. What do you do?",
+    "indiceLabel": "Check a source",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c10a", "label": "Sometimes authors want to stay anonymous. That's fine." },
+      { "id": "c10b", "label": "I treat it with caution and look for other sources." },
+      { "id": "c10c", "label": "A site that publishes lots of articles is trustworthy." }
+    ],
+    "correctOptionId": "c10b",
+    "explanation": "A good article is signed and cites its sources. If it doesn't, that's a red flag. Check AFP Fact Check or Les Décodeurs to verify.",
+    "articleId": "a4"
+  },
+  {
+    "id": "c11",
+    "question": "A video shows a politician saying something embarrassing. But their lips are out of sync with the words. What could this hide?",
+    "indiceLabel": "Identify a generated image",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c11a", "label": "Probably a connection issue causing a delay in the sound." },
+      { "id": "c11b", "label": "It could be a faked video – a deepfake." },
+      { "id": "c11c", "label": "Compressed videos always have this kind of glitch." }
+    ],
+    "correctOptionId": "c11b",
+    "explanation": "Lip-sync issues are a classic sign of a manipulated video. Also check the eyes and the edges of the face. If several clues add up, be cautious.",
+    "articleId": "a3"
+  },
+  {
+    "id": "c12",
+    "question": "An article touches you deeply and makes you want to share it right away. What's the best attitude?",
+    "indiceLabel": "Spot emotional manipulation",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c12a", "label": "If I'm moved, the info must be important. I share right away." },
+      { "id": "c12b", "label": "I take time to check before sharing, even if I want to react." },
+      { "id": "c12c", "label": "I never share emotional information – it's always false." }
+    ],
+    "correctOptionId": "c12b",
+    "explanation": "False information often plays on emotions. If you're emotional, that's the moment to wait. Take 24 hours. The true story will still be there tomorrow.",
+    "articleId": "a5"
+  }
+]

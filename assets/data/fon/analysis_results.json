@@ -1,0 +1,164 @@
+[
+  {
+    "id": "r1",
+    "confidence": "uncertain",
+    "conclusion": "Mi ganjɛwu ǎ. Nǔ e wu mǐ nɔ xò nǔ kpɔ́n é ɖíe.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "azinkàn",
+        "description": "Mǐ tuùn tɛn ɛntɛnɛti tɔn elɔ ganji ǎ. Xójlawema e è nɔ zán hwɛhwɛ lɛ é nɔ ɖɔ xó dó wǔ tɔn ǎ."
+      },
+      {
+        "icon": "image",
+        "title": "ɖiɖe",
+        "description": "Yìnyɔ́ kpódó wěziza kpó nɔ́ sɔgbe ǎ. É cí fɔtóo nǔgbo ɖé ɖɔhun ǎ."
+      },
+      {
+        "icon": "language",
+        "title": "Xógbe e è ɖɔ dó nǔ wu é",
+        "description": "Mɛ ɖevo ɖo xo ɖɔ wɛ do info enɛ ɔ wu a. Enyi é ɖò taji ɔ, xójlajla sín nǔ ɖevo lɛ na nɔ ɖɔ xó d’eji."
+      },
+      {
+        "icon": "visibility",
+        "title": "Nǔ e LUCIDE ɖ’ayi wu é .",
+        "description": "Nǔ kpɛví kpɛví gègě nɔ zɔ́n bɔ mǐ nɔ lin ɖɔ è vɔ́ ɖiɖe enɛ jlaɖó alǒ bló tuto tɔn."
+      }
+    ]
+  },
+  {
+    "id": "r2",
+    "confidence": "high",
+    "conclusion": "É cí ɖɔ è sixu ɖeji dó nǔ enɛ lɛ wu sɔgbe xá nǔ e mǐ gbéjé kpɔ́n lɛ é.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "azinkàn",
+        "description": "È tuùn tɛn ɔ. È nɔ ɖó alɔ xota ɔ jí, bo nɔ lɛ́ ɖɔ fí e è mɔ nǔ ɔ sín lɛ é."
+      },
+      {
+        "icon": "image",
+        "title": "ɖiɖe",
+        "description": "Fótóo ɔ sɔgbe. Nǔ e ma ko jɛ ǎ é ɖé ɖò zinflú lɛ alǒ nǔ kpɛví kpɛví lɛ mɛ ǎ."
+      },
+      {
+        "icon": "language",
+        "title": "Xógbe e è ɖɔ dó nǔ wu é",
+        "description": "Xójlawema mɛɖesúsínínɔ tɔn gègě ɖɔ xó ɖokpo ɔ. Ye ɖó jɔtɛn ɖokpo ɔ lɛ."
+      },
+      {
+        "icon": "visibility",
+        "title": "Nǔ e LUCIDE ɖ’ayi wu é .",
+        "description": "Nǔ bǐ wɛ nɔ sɔgbe. Mǐ mɔ wuntun adingban tɔn ɖě ǎ."
+      }
+    ]
+  },
+  {
+    "id": "r3",
+    "confidence": "uncertain",
+    "conclusion": "É nyɔ́ hú ɖɔ è ni cɔ́ mɛɖée cobo má nǔ.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "azinkàn",
+        "description": "Mǐ sixu tuùn mɛ e ɖè nǔ elɔ tɔ́n é ǎ. Mɛ e wlan wema ɔ é alǒ tutoblonunu ɖé sín nyikɔ ɖě ɖò finɛ ǎ."
+      },
+      {
+        "icon": "image",
+        "title": "ɖiɖe",
+        "description": "Fótóo ɔ ko ɖó xwè mɔkpan. Mǐ ɖè tɔ́n bo na dó ɖɔ xó dó nǔ e jɛ ɖò malin-malin mɛ é ɖé jí."
+      },
+      {
+        "icon": "language",
+        "title": "Xógbe e è ɖɔ dó nǔ wu é",
+        "description": "Nǔ e ɖɔ wɛ è ɖè é sɔgbe xá nǔ e mɛ e è gbéjé kpɔ́n lɛ é ɖɔ é ǎ."
+      },
+      {
+        "icon": "visibility",
+        "title": "Nǔ e LUCIDE ɖ’ayi wu é .",
+        "description": "Nǔ e è ma tuùn ǎ é + fɔtóo xóxó e è vɔ́ zán é = kpɔ́n cobo má."
+      }
+    ]
+  },
+  {
+    "id": "r4",
+    "confidence": "high",
+    "conclusion": "Nǔ lɛ bǐ nɔ cí nǔ ɖokpo ɔ ɖɔhun. É cí ɖɔ nǔ enɛ lɛ nyí nǔgbo ɖɔhun.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "azinkàn",
+        "description": "Tutoblonunu acɛkpikpa tɔn ɖé wɛ nɔ na nǔ lɛ. È sixu mɔ wema yetɔn lɛ ɖò Ɛntɛnɛti jí."
+      },
+      {
+        "icon": "image",
+        "title": "ɖiɖe",
+        "description": "Fótóo ɔ sɔgbe xá nǔ e mǐ mɔ ɖò nǔ e jɛ é sín nǔ e è hɛn ɖ’ayǐ lɛ é mɛ é."
+      },
+      {
+        "icon": "language",
+        "title": "Xógbe e è ɖɔ dó nǔ wu é",
+        "description": "Nǔ e è ɖɔ é ɔ, tɛn ɛntɛnɛti tɔn e jí è nɔ gbéjé nǔ kpɔ́n ɖè lɛ é gègě nɔ xlɛ́ ɖɔ nǔgbo wɛ."
+      },
+      {
+        "icon": "visibility",
+        "title": "Nǔ e LUCIDE ɖ’ayi wu é .",
+        "description": "È mɔ kúnnuɖenú ɖě bo xlɛ́ ɖɔ è ɖyɔ nǔ lɛ ǎ. Nǔ ɖebǔ cí nǔ e è na ɖó adingban na é ɖɔhun ǎ."
+      }
+    ]
+  },
+  {
+    "id": "r5",
+    "confidence": "uncertain",
+    "conclusion": "Mǐ nɔ ɖè wě xá mɛ ɖɔ è ni cɔ́ mɛɖée: nǔ ɖé lɛ ɖò wɛn ǎ.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "azinkàn",
+        "description": "Tɛn ɔ ko lín ǎ. Mǐ tuùn tan tɔn alǒ lee é syɛn sɔ́ é ǎ."
+      },
+      {
+        "icon": "image",
+        "title": "ɖiɖe",
+        "description": "Nǔnywɛ xwitixwiti sín nǔ e ɖò fɔtóo ɔ mɛ lɛ é xlɛ́ ɖɔ è ɖyɔ ɛ."
+      },
+      {
+        "icon": "language",
+        "title": "Xógbe e è ɖɔ dó nǔ wu é",
+        "description": "Gbè ɔ nɔ hɛn mɛ ɖó te tawun. Wlɛnwín e è nɔ zán dó má nǔ mɛ ma lin tamɛ kpɔ́n ǎ é ɖé wɛ nyí enɛ."
+      },
+      {
+        "icon": "visibility",
+        "title": "Nǔ e LUCIDE ɖ’ayi wu é .",
+        "description": "Mǐ nɔ ɖè wě xá we ɖɔ a ni yì tɛn ɛntɛnɛti tɔn e jí è nɔ gbéjé nǔ lɛ kpɔ́n ɖè é ɖé jí cobo má nǔ lɛ."
+      }
+    ]
+  },
+  {
+    "id": "r6",
+    "confidence": "high",
+    "conclusion": "É cí ɖɔ è sixu ɖeji dó nǔ enɛ lɛ wu ɖɔhun nú mǐ. Nǔ e è mɔ lɛ é yí gbè na.",
+    "facets": [
+      {
+        "icon": "link",
+        "title": "azinkàn",
+        "description": "Xójlawema wlantɔ́ e nɔ wlan nǔ hwɛhwɛ ɖò xójlawema elɔ mɛ é wɛ ɖó alɔ xota ɔ jí."
+      },
+      {
+        "icon": "image",
+        "title": "ɖiɖe",
+        "description": "Fótóo ɔ gosin xójlawema ɖé gɔ́n. É sɔgbe tawun xá nǔ e è tinmɛ é."
+      },
+      {
+        "icon": "language",
+        "title": "Xógbe e è ɖɔ dó nǔ wu é",
+        "description": "Gbè ɔ nɔ ɖó vo ǎ. Nǔ e è ɖɔ lɛ é nɔ gudo nú nǔjlɛdonǔwu lɛ kpo fí e è mɔ nǔ lɛ ɖè lɛ é kpo."
+      },
+      {
+        "icon": "visibility",
+        "title": "Nǔ e LUCIDE ɖ’ayi wu é .",
+        "description": "Nǔ e ɖò nǔ ɔ mɛ lɛ é bǐ nɔ sɔgbe xá yeɖée. Mǐ mɔ nǔ ɖebǔ e sixu zɔ́n bɔ mǐ na xò nǔ kpɔ́n é ǎ."
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "a1",
+    "title": "How to read a picture",
+    "summary": "Learn to spot signs that an image was made or changed by a computer.",
+    "readingTime": "2 min",
+    "illustrationAsset": "assets/illustrations/senior_using_magnifying_loupe_on_phone_screen_v1.svg",
+    "body": "Computer-made images are getting more realistic. Sometimes you can't tell them apart from real photos. But there are small clues you can learn to see.\n\nLook at the shadows. In real life, light comes from one direction. If shadows go every which way, something's off.\n\nCheck the skin. Computer-made faces are often too smooth. You don't see pores, wrinkles, or freckles. Hair and hands are also hard for computers to get right. They often have errors.\n\nLook at the background. It should follow the same rules as the foreground. If objects are blurry or twisted, that's a sign.\n\nWhat to do? Before sharing an image that looks odd, take 30 seconds to examine it. Zoom in on faces, hands, edges. You can also use Google Lens or TinEye. These tools tell you if the photo has appeared elsewhere before.\n\nSource: AFP Fact Check (factcheck.afp.com)."
+  },
+  {
+    "id": "a2",
+    "title": "Cognitive biases",
+    "summary": "The mental shortcuts that make us believe too quickly.",
+    "readingTime": "3 min",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "body": "Our brains move fast. To get through daily life, they take shortcuts. That's handy, but it can trick us.\n\nFirst shortcut: we believe things that confirm what we already think. If you already believe something, you'll accept an article that says it without checking.\n\nSecond: the more we see an idea, the more true it feels. That's why false news spreads so well. Repetition creates a feeling of familiarity.\n\nThird: headlines that scare or anger us grab our attention. Emotion takes over from thinking.\n\nHow to protect yourself? The simplest way is to ask: \"Why do I believe this?\" before sharing.\n\nSource: UNESCO (unesco.org/en/media-information-literacy)."
+  },
+  {
+    "id": "a3",
+    "title": "Video deepfakes",
+    "summary": "How to tell if a video was made by a computer.",
+    "readingTime": "4 min",
+    "illustrationAsset": "assets/illustrations/senior_watching_video_media_phone_attentive_expression_v1.svg",
+    "body": "Some videos are faked by computers. They can put one person's face on another person's body. The technology is becoming easier to get.\n\nHow to spot them? Look at the eyes. Blinking is often strange: too rare or too fast. Look at the edges of the face, near the hair or ears. They might look blurry. Also listen to the sound. A computer-made voice sounds less natural. Breaths happen at the wrong moments.\n\nAsk about context. Could this person really have said that, at that place, at that time? A quick internet search can often give you an answer.\n\nTools like Deepware Scanner can analyze videos. But your eyes and common sense are still your best tools.\n\nSource: EU DisinfoLab (disinfo.eu)."
+  },
+  {
+    "id": "a4",
+    "title": "Checking a source",
+    "summary": "Simple steps to verify information.",
+    "readingTime": "2 min",
+    "illustrationAsset": "assets/illustrations/senior_scrutinizing_phone_photo_furrowed_brow_v1.svg",
+    "body": "Before sharing an article, take a few seconds to check. Here's how.\n\nFirst, look at who wrote it. Does the site have a name? Is the article signed? If you can't tell who the author is, be cautious. Real media outlets name their journalists.\n\nNext, check the date. Old information can resurface. A photo from five years ago might be used to talk about something happening today.\n\nFinally, see if other media are talking about it. Important news is covered by several sources. If only one site mentions it, that's a warning.\n\nSites like AFP Fact Check, Les Décodeurs (Le Monde), or Checknews (Libération) fact-check information. You can use them for free.\n\nSource: AFP Fact Check (factcheck.afp.com) / Les Décodeurs (lemonde.fr/en/les-decodeurs)."
+  },
+  {
+    "id": "a5",
+    "title": "Emotional manipulation",
+    "summary": "Techniques that use our feelings to make us share.",
+    "readingTime": "3 min",
+    "illustrationAsset": "assets/illustrations/senior_loading_analysis_phone_clock_icon_realtime_v1.svg",
+    "body": "Many false information pieces play on our feelings. They want us to react quickly, without thinking.\n\nWatch out for words like \"URGENT\" or \"Share before censorship.\" They're meant to rush you. When you're rushed, you don't check.\n\nWatch out for topics that scare you, like health or safety. Our survival instinct takes over. We share without verifying.\n\nWatch out for headlines that outrage you. Indignation makes us want to act right away.\n\nThe golden rule: wait 24 hours. If the information is true, it will still be true tomorrow. Meanwhile, facts get clearer.\n\nSource: ISD (isdglobal.org, formerly First Draft)."
+  },
+  {
+    "id": "a6",
+    "title": "Fake accounts and astroturfing",
+    "summary": "When a popular opinion is actually organized.",
+    "readingTime": "3 min",
+    "illustrationAsset": "assets/illustrations/intergenerational_trust_senior_grandparent_younger_looking_phone_together_v1.svg",
+    "body": "Online, an opinion can seem very widespread. But sometimes, it's an illusion. Organized groups create fake accounts to make people believe in a spontaneous movement. That's called astroturfing.\n\nHow to spot a fake account? It was created recently. It has few personal photos. Its profile picture looks too perfect (often made by computer). It posts many messages, all in the same direction.\n\nThere are \"click farms.\" People are paid to comment and share messages. An opinion that seems huge might come from just a few people.\n\nWhat to do? Don't trust the number of likes or shares. Popularity isn't proof of truth. Look for varied sources.\n\nSource: EU DisinfoLab (disinfo.eu)."
+  }
+]

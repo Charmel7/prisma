@@ -1,0 +1,170 @@
+[
+  {
+    "id": "c1",
+    "question": "Sur une photo, l'ombre du personnage va à gauche. Mais l'ombre de l'arbre derrière lui va à droite. Qu'est-ce que cela vous dit ?",
+    "indiceLabel": "Observer une image",
+    "illustrationAsset": "assets/illustrations/senior_loading_analysis_phone_clock_icon_realtime_v2.svg",
+    "options": [
+      { "id": "c1a", "label": "La photo est sûrement vraie. Les ombres peuvent changer avec l'heure." },
+      { "id": "c1b", "label": "C'est un signe que la photo a peut-être été modifiée ou fabriquée." },
+      { "id": "c1c", "label": "Ça dépend juste de la météo au moment de la photo." }
+    ],
+    "correctOptionId": "c1b",
+    "explanation": "Dans la vraie vie, la lumière vient d'une seule direction. Si les ombres partent dans des sens différents, c'est souvent le signe qu'on a collé plusieurs images ensemble. C'est un indice classique de photo truquée.",
+    "articleId": "a1"
+  },
+  {
+    "id": "c2",
+    "question": "Vous voyez une vidéo où une personnalité dit des choses choquantes. La vidéo a été partagée 10 000 fois. Quelle est la première chose à faire ?",
+    "indiceLabel": "Vérifier une source",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "options": [
+      { "id": "c2a", "label": "Je la partage tout de suite à mes proches pour les prévenir." },
+      { "id": "c2b", "label": "Je vérifie si des médias connus en parlent aussi." },
+      { "id": "c2c", "label": "Je me dis que si tant de gens l'ont partagée, c'est forcément vrai." }
+    ],
+    "correctOptionId": "c2b",
+    "explanation": "Le nombre de partages ne veut rien dire. Une fausse info peut devenir virale très vite. La bonne réaction : chercher si un journal sérieux confirme l'information.",
+    "articleId": "a4"
+  },
+  {
+    "id": "c3",
+    "question": "Un titre dit : \"URGENT – Ce médicament tue ! Partagez avant la censure !\". Qu'est-ce qui devrait vous alerter ?",
+    "indiceLabel": "Repérer la manipulation émotionnelle",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c3a", "label": "Le mot URGENT prouve qu'il s'agit d'une vraie alerte de santé." },
+      { "id": "c3b", "label": "L'appel à partager vite \"avant censure\" est un piège pour empêcher de vérifier." },
+      { "id": "c3c", "label": "Les vrais dangers sont toujours signalés comme ça." }
+    ],
+    "correctOptionId": "c3b",
+    "explanation": "Quand on vous presse et qu'on menace de \"censure\", on veut surtout que vous partagiez sans réfléchir. Prenez le temps d'aller voir sur un site officiel de santé.",
+    "articleId": "a5"
+  },
+  {
+    "id": "c4",
+    "question": "Dans une vidéo, le présentateur ne cligne presque pas des yeux, ou de façon irrégulière. Qu'est-ce que cela peut indiquer ?",
+    "indiceLabel": "Identifier une image générée",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c4a", "label": "Il était très concentré, c'est normal." },
+      { "id": "c4b", "label": "C'est peut-être une vidéo truquée par ordinateur." },
+      { "id": "c4c", "label": "La qualité de l'image peut changer l'apparence des yeux." }
+    ],
+    "correctOptionId": "c4b",
+    "explanation": "Les vidéos fabriquées par ordinateur ont souvent du mal à imiter les clignements naturels. Si en plus les bords du visage sont flous ou la voix décalée, c'est un indice sérieux.",
+    "articleId": "a3"
+  },
+  {
+    "id": "c5",
+    "question": "Vous lisez une info alarmante. Vous vous rendez compte que vous aviez déjà pensé la même chose. Quel biais peut influencer votre jugement ?",
+    "indiceLabel": "Repérer les biais cognitifs",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "options": [
+      { "id": "c5a", "label": "Le biais de confirmation : on croit plus facilement ce qui confirme nos idées." },
+      { "id": "c5b", "label": "Le biais de nouveauté : les infos récentes sont toujours plus fiables." },
+      { "id": "c5c", "label": "Le biais de mémoire : les faits anciens sont moins sûrs que les récents." }
+    ],
+    "correctOptionId": "c5a",
+    "explanation": "Notre cerveau aime qu'on lui donne raison. Du coup, on accepte plus vite une info qui va dans notre sens. Le réflexe : se demander \"et si je cherchais une preuve du contraire ?\"",
+    "articleId": "a2"
+  },
+  {
+    "id": "c6",
+    "question": "Une photo dramatique circule. Vous faites une recherche d'image inversée et vous découvrez qu'elle date de 5 ans. Qu'en concluez-vous ?",
+    "indiceLabel": "Vérifier une source",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c6a", "label": "On utilise peut-être une vieille photo pour faire croire à un événement récent." },
+      { "id": "c6b", "label": "Peu importe la date, la photo est valable si la situation est semblable." },
+      { "id": "c6c", "label": "La recherche d'image inversée n'est pas fiable, je l'ignore." }
+    ],
+    "correctOptionId": "c6a",
+    "explanation": "C'est une astuce très courante : ressortir une vieille photo pour illustrer une fausse actualité. Google Lens ou TinEye sont des outils gratuits pour vérifier ça en quelques secondes.",
+    "articleId": "a4"
+  },
+  {
+    "id": "c7",
+    "question": "Sur une image fabriquée par ordinateur, les mains ont parfois 6 doigts ou des formes bizarres. Pourquoi ?",
+    "indiceLabel": "Identifier une image générée",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c7a", "label": "Les ordinateurs ont du mal à dessiner des mains correctement. C'est une erreur fréquente." },
+      { "id": "c7b", "label": "Les artistes ajoutent des doigts pour se faire remarquer." },
+      { "id": "c7c", "label": "C'est une règle artistique, les mains sont volontairement stylisées." }
+    ],
+    "correctOptionId": "c7a",
+    "explanation": "Les mains sont difficiles à imiter pour un ordinateur : les doigts, les articulations, les positions... C'est un détail à toujours vérifier. Si une main vous semble étrange, méfiez-vous.",
+    "articleId": "a1"
+  },
+  {
+    "id": "c8",
+    "question": "Un compte tout récent publie des dizaines de messages par jour, tous sur le même sujet politique. Qu'est-ce que cela suggère ?",
+    "indiceLabel": "Repérer les faux comptes",
+    "illustrationAsset": "assets/illustrations/senior_watching_video_media_phone_attentive_expression_v2.svg",
+    "options": [
+      { "id": "c8a", "label": "C'est juste un passionné très actif, rien d'anormal." },
+      { "id": "c8b", "label": "Il pourrait s'agir d'un faux compte ou d'une campagne organisée." },
+      { "id": "c8c", "label": "Les nouveaux comptes sont souvent plus engagés." }
+    ],
+    "correctOptionId": "c8b",
+    "explanation": "Un compte récent, très actif et militant, c'est un signal. Parfois, des groupes créent beaucoup de faux comptes pour donner l'illusion que tout le monde pense comme eux. Méfiez-vous des opinions qui semblent trop unanimes.",
+    "articleId": "a6"
+  },
+  {
+    "id": "c9",
+    "question": "Vous lisez la même information dans trois articles différents. Vous êtes de plus en plus convaincu qu'elle est vraie. Quel phénomène est en jeu ?",
+    "indiceLabel": "Repérer les biais cognitifs",
+    "illustrationAsset": "assets/illustrations/senior_pensive_confused_question_mark_thought_bubble_v1.svg",
+    "options": [
+      { "id": "c9a", "label": "L'effet de répétition : plus on voit une info, plus elle nous semble vraie." },
+      { "id": "c9b", "label": "Trois sources différentes, c'est forcément fiable." },
+      { "id": "c9c", "label": "Si beaucoup de gens le disent, c'est que c'est vrai." }
+    ],
+    "correctOptionId": "c9a",
+    "explanation": "Notre cerveau se laisse bercer par la répétition. Une info vue trois fois nous paraît plus crédible. La désinformation exploite ce biais en inondant les réseaux avec les mêmes messages.",
+    "articleId": "a2"
+  },
+  {
+    "id": "c10",
+    "question": "Un site publie un article inquiétant, mais sans nom d'auteur ni sources. Que faites-vous ?",
+    "indiceLabel": "Vérifier une source",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c10a", "label": "Parfois les auteurs veulent rester anonymes, c'est normal." },
+      { "id": "c10b", "label": "Je prends des pincettes et je cherche d'autres sources." },
+      { "id": "c10c", "label": "Un site qui publie beaucoup d'articles est fiable." }
+    ],
+    "correctOptionId": "c10b",
+    "explanation": "Un bon article est signé et cite ses sources. Si ce n'est pas le cas, c'est un signal d'alarme. Allez voir du côté d'AFP Factuel ou des Décodeurs pour vérifier.",
+    "articleId": "a4"
+  },
+  {
+    "id": "c11",
+    "question": "Une vidéo montre un politique en train de dire quelque chose de gênant. Mais ses lèvres ne sont pas synchronisées avec les mots. Qu'est-ce que cela peut cacher ?",
+    "indiceLabel": "Identifier une image générée",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c11a", "label": "C'est sûrement un problème de connexion qui décale le son." },
+      { "id": "c11b", "label": "Ça peut être une vidéo truquée, un deepfake." },
+      { "id": "c11c", "label": "Les vidéos compressées ont toujours ce genre de défaut." }
+    ],
+    "correctOptionId": "c11b",
+    "explanation": "Un décalage entre les lèvres et la voix, c'est un signe classique de vidéo manipulée. Regardez aussi les yeux et les bords du visage. Si plusieurs indices s'accumulent, soyez prudent.",
+    "articleId": "a3"
+  },
+  {
+    "id": "c12",
+    "question": "Un article vous touche en plein cœur et vous donne envie de partager tout de suite. Quelle est la meilleure attitude ?",
+    "indiceLabel": "Repérer la manipulation émotionnelle",
+    "illustrationAsset": "assets/illustrations/senior_zoomed_inspecting_phone_media_detailed_v3.svg",
+    "options": [
+      { "id": "c12a", "label": "Si je suis ému, c'est que l'info est importante. Je partage tout de suite." },
+      { "id": "c12b", "label": "Je prends le temps de vérifier avant de partager, même si j'ai envie de réagir." },
+      { "id": "c12c", "label": "Je ne partage jamais les infos émouvantes, elles sont toujours fausses." }
+    ],
+    "correctOptionId": "c12b",
+    "explanation": "Les fausses infos jouent souvent sur les émotions. Si vous êtes ému, c'est le moment d'attendre. Prenez 24 heures. L'info vraie tiendra jusqu'à demain.",
+    "articleId": "a5"
+  }
+]
