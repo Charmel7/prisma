@@ -32,8 +32,8 @@ import 'package:http/http.dart' as http;
 // Configuration API
 // ---------------------------------------------------------------------------
 const String _apiBaseUrl = 'https://ronaldodev-api.hf.space';
-const String _hfToken = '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';
-const String _apiKey = '4PqlHpzt5FOdCUimOe49D3R97l11l1VhPk7YWaOWo2c';
+final String _hfToken = Platform.environment['TTS_HF_TOKEN'] ?? '';
+final String _apiKey = Platform.environment['TTS_API_KEY'] ?? '';
 
 const String _sourceLang = 'fr';
 
@@ -597,6 +597,10 @@ Future<List<dynamic>> _translateListOfObjects(
 // Main
 // ---------------------------------------------------------------------------
 Future<void> main(List<String> args) async {
+  if (_hfToken.isEmpty || _apiKey.isEmpty) {
+    stderr.writeln('Variables manquantes : TTS_HF_TOKEN et TTS_API_KEY (voir .env.example).');
+    exit(64);
+  }
   // --- Options de ligne de commande ---
   final skipExisting = args.contains('--skip-existing');
   if (skipExisting) {
