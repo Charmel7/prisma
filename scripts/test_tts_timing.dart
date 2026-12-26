@@ -20,8 +20,8 @@ import 'package:http/http.dart' as http;
 // Configuration (identique à tts_config.dart)
 // ---------------------------------------------------------------------------
 const String _apiBaseUrl = 'https://ronaldodev-api.hf.space';
-const String _hfToken = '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';
-const String _apiKey = '4PqlHpzt5FOdCUimOe49D3R97l11l1VhPk7YWaOWo2c';
+final String _hfToken = Platform.environment['TTS_HF_TOKEN'] ?? '';
+final String _apiKey = Platform.environment['TTS_API_KEY'] ?? '';
 
 const Map<String, String> _apiTtsCodes = {
   'fr': 'fr',
@@ -62,6 +62,10 @@ Future<Uint8List> fetchAudioBytes(String text, String language) async {
 // Main
 // ---------------------------------------------------------------------------
 Future<void> main(List<String> args) async {
+  if (_hfToken.isEmpty || _apiKey.isEmpty) {
+    stderr.writeln('Variables manquantes : TTS_HF_TOKEN et TTS_API_KEY (voir .env.example).');
+    exit(64);
+  }
   final language = args.isNotEmpty ? args[0] : 'fon';
   final articlePath = 'assets/data/$language/articles.json';
 

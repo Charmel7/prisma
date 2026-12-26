@@ -44,3 +44,12 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 /android/build/
+
+# Secrets et environnement local
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+android/key.properties
+android/local.properties
